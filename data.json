@@ -1,0 +1,4441 @@
+{
+  "products": [
+    {
+      "description": "Men MG4+",
+      "category": "FOOTWEAR",
+      "msrp": 225,
+      "colors": {
+        "SNOW": 2426,
+        "MONUMENT": 481,
+        "TWILIGHT": 1026
+      },
+      "sizes": {
+        "8": 447,
+        "9": 856,
+        "10": 751,
+        "8.5": 525,
+        "9.5": 779,
+        "10.5": 575
+      },
+      "totalUnits": 3933
+    },
+    {
+      "description": "KILTIE GALLIVANTER",
+      "category": "FOOTWEAR",
+      "msrp": 225,
+      "colors": {
+        "SNOW": 1812
+      },
+      "sizes": {
+        "7": 492,
+        "8": 394,
+        "6.5": 232,
+        "7.5": 562,
+        "8.5": 132
+      },
+      "totalUnits": 1812
+    },
+    {
+      "description": "Ladies Seasonal Glove",
+      "category": "ACCESSORIES",
+      "msrp": 35,
+      "colors": {
+        "OLEANDER": 837,
+        "SUNSHINE": 470,
+        "Baja": 62
+      },
+      "sizes": {
+        "S": 544,
+        "M": 411,
+        "M/L": 237,
+        "XS": 177
+      },
+      "totalUnits": 1369
+    },
+    {
+      "description": "Ladies Collection Glove",
+      "category": "ACCESSORIES",
+      "msrp": 35,
+      "colors": {
+        "LAVENDER": 720,
+        "BLOSSOM": 134,
+        "Clover": 5,
+        "ONYX": 20,
+        "PATRIOT": 30
+      },
+      "sizes": {
+        "XS": 175,
+        "M": 263,
+        "M/L": 323,
+        "S": 148
+      },
+      "totalUnits": 909
+    },
+    {
+      "description": "LADIES MG4X2",
+      "category": "FOOTWEAR",
+      "msrp": 225,
+      "colors": {
+        "SNOW": 1,
+        "VISTA BLUE": 759
+      },
+      "sizes": {
+        "7": 1,
+        "9": 141,
+        "10": 198,
+        "11": 39,
+        "8.5": 33,
+        "9.5": 191,
+        "10.5": 157
+      },
+      "totalUnits": 760
+    },
+    {
+      "description": "Men DAYTONA PLUS 4-WAY TOP",
+      "category": "ACCESSORIES",
+      "msrp": 350,
+      "colors": {
+        "SNOW": 293,
+        "PINE": 109,
+        "TWILIGHT": 159
+      },
+      "sizes": {
+        "OS": 561
+      },
+      "totalUnits": 561
+    },
+    {
+      "description": "TRANSPORTER III TOUR CARRY GOLF BAG 6-WAY TOP",
+      "category": "ACCESSORIES",
+      "msrp": 395,
+      "colors": {
+        "SNOW": 419
+      },
+      "sizes": {
+        "OS": 419
+      },
+      "totalUnits": 419
+    },
+    {
+      "description": "DAYTONA PLUS CARRY BAG",
+      "category": "ACCESSORIES",
+      "msrp": 375,
+      "colors": {
+        "SNOW": 98,
+        "TWILIGHT": 198,
+        "SEAGLASS": 98
+      },
+      "sizes": {
+        "OS": 394
+      },
+      "totalUnits": 394
+    },
+    {
+      "description": "FEATHERWEIGHT SLEEVELESS POLO",
+      "category": "APPAREL",
+      "msrp": 110,
+      "colors": {
+        "LILAC": 299
+      },
+      "sizes": {
+        "XS": 10,
+        "S": 66,
+        "M": 131,
+        "L": 62,
+        "XL": 30
+      },
+      "totalUnits": 299
+    },
+    {
+      "description": "EMBROIDERED POLO",
+      "category": "APPAREL",
+      "msrp": 120,
+      "colors": {
+        "TWILIGHT": 243
+      },
+      "sizes": {
+        "XS": 176,
+        "S": 67
+      },
+      "totalUnits": 243
+    },
+    {
+      "description": "TRANSPORTER TOUR CARRY BAG",
+      "category": "ACCESSORIES",
+      "msrp": 395,
+      "colors": {
+        "SNOW": 214
+      },
+      "sizes": {
+        "OS": 214
+      },
+      "totalUnits": 214
+    },
+    {
+      "description": "ESSENTIAL SILCONE PATCH GLOVE",
+      "category": "ACCESSORIES",
+      "msrp": 35,
+      "colors": {
+        "Baja": 147,
+        "S/BLU": 60,
+        "SUNSHINE": 1
+      },
+      "sizes": {
+        "S": 101,
+        "M": 65,
+        "M/L": 25,
+        "XS": 17
+      },
+      "totalUnits": 208
+    },
+    {
+      "description": "DAYTONA PLUS 4-WAY TOP",
+      "category": "ACCESSORIES",
+      "msrp": 350,
+      "colors": {
+        "ONYX": 188,
+        "KNOCKOUT PINK": 9
+      },
+      "sizes": {
+        "OS": 197
+      },
+      "totalUnits": 197
+    },
+    {
+      "description": "LIGHTWEIGHT GOLF BAG 4-WAY TOP",
+      "category": "ACCESSORIES",
+      "msrp": 365,
+      "colors": {
+        "RUBY": 88,
+        "ONYX CAMO": 38,
+        "TWILIGHT": 38
+      },
+      "sizes": {
+        "OS": 164
+      },
+      "totalUnits": 164
+    },
+    {
+      "description": "QUILTED POLISHED NYLON MERINO WOOL LINED PUFF VEST",
+      "category": "APPAREL",
+      "msrp": 350,
+      "colors": {
+        "ONYX": 100,
+        "SKY": 50
+      },
+      "sizes": {
+        "XS": 30,
+        "S": 75,
+        "M": 45
+      },
+      "totalUnits": 150
+    },
+    {
+      "description": "DAYTONA PLUS CARRY GOLF BAG",
+      "category": "ACCESSORIES",
+      "msrp": 375,
+      "colors": {
+        "STONE": 150
+      },
+      "sizes": {
+        "OS": 150
+      },
+      "totalUnits": 150
+    },
+    {
+      "description": "TRANSPORTER TOUR CARRY GOLF BAG 14-WAY TOP",
+      "category": "ACCESSORIES",
+      "msrp": 415,
+      "colors": {
+        "TWILIGHT": 145
+      },
+      "sizes": {
+        "OS": 145
+      },
+      "totalUnits": 145
+    },
+    {
+      "description": "KILLER LUXE GOLF BAG 4-WAY TOP",
+      "category": "ACCESSORIES",
+      "msrp": 415,
+      "colors": {
+        "ONYX": 139
+      },
+      "sizes": {
+        "OS": 139
+      },
+      "totalUnits": 139
+    },
+    {
+      "description": "Men PERFORATED G/DRIVE GOLF SHOE",
+      "category": "FOOTWEAR",
+      "msrp": 250,
+      "colors": {
+        "TWILIGHT": 129
+      },
+      "sizes": {
+        "8": 24,
+        "10": 87,
+        "10.5": 18
+      },
+      "totalUnits": 129
+    },
+    {
+      "description": "FEATHERWEIGHT SILKY TECH NYLON FULLZIP MIDLAYER",
+      "category": "APPAREL",
+      "msrp": 155,
+      "colors": {
+        "ONYX": 120
+      },
+      "sizes": {
+        "XS": 30,
+        "S": 62,
+        "M": 28
+      },
+      "totalUnits": 120
+    },
+    {
+      "description": "COLOUR BLOCK 1/4 ZIP",
+      "category": "APPAREL",
+      "msrp": 145,
+      "colors": {
+        "LHGR": 120
+      },
+      "sizes": {
+        "XS": 24,
+        "S": 60,
+        "M": 36
+      },
+      "totalUnits": 120
+    },
+    {
+      "description": "Men TWO TONE RIB COLLAR TECH PIQUÉ POLO",
+      "category": "APPAREL",
+      "msrp": 120,
+      "colors": {
+        "ONYX": 110
+      },
+      "sizes": {
+        "M": 15,
+        "L": 35,
+        "XL": 35,
+        "XXL": 15,
+        "3XL": 10
+      },
+      "totalUnits": 110
+    },
+    {
+      "description": "CIRCLE G'S COATED NYLON QUILTED PUFFER VEST",
+      "category": "APPAREL",
+      "msrp": 475,
+      "colors": {
+        "STONE": 100,
+        "ISLE": 1
+      },
+      "sizes": {
+        "XS": 40,
+        "S": 41,
+        "M": 20
+      },
+      "totalUnits": 101
+    },
+    {
+      "description": "STRIPED RIBBED CREW SOCK",
+      "category": "ACCESSORIES",
+      "msrp": 20,
+      "colors": {
+        "TWILIGHT": 100
+      },
+      "sizes": {
+        "M/L": 50,
+        "L/XL": 50
+      },
+      "totalUnits": 100
+    },
+    {
+      "description": "Women EXPLODED CAMO LIGHTWEIGHT CARRY BAG",
+      "category": "ACCESSORIES",
+      "msrp": 365,
+      "colors": {
+        "STONE": 98
+      },
+      "sizes": {
+        "OS": 98
+      },
+      "totalUnits": 98
+    },
+    {
+      "description": "TONAL SNAPBACK",
+      "category": "HEADWEAR",
+      "msrp": 45,
+      "colors": {
+        "BLOSSOM": 30,
+        "BLUSH": 30,
+        "CHARCOAL": 30
+      },
+      "sizes": {
+        "OS": 90
+      },
+      "totalUnits": 90
+    },
+    {
+      "description": "FEATHERWEIGHT SILKY TECH NYLON QUARTER ZIP POLO",
+      "category": "APPAREL",
+      "msrp": 120,
+      "colors": {
+        "SKY": 90
+      },
+      "sizes": {
+        "S": 50,
+        "M": 40
+      },
+      "totalUnits": 90
+    },
+    {
+      "description": "MENS MG4X2",
+      "category": "FOOTWEAR",
+      "msrp": 225,
+      "colors": {
+        "TWILIGHT": 33,
+        "ONYX": 26,
+        "NIMBUS": 25
+      },
+      "sizes": {
+        "8": 10,
+        "9": 30,
+        "10": 9,
+        "11": 14,
+        "12": 14,
+        "13": 7
+      },
+      "totalUnits": 84
+    },
+    {
+      "description": "STRIPED HEART G'S SN",
+      "category": "HEADWEAR",
+      "msrp": 35,
+      "colors": {
+        "SKY": 72
+      },
+      "sizes": {
+        "OS": 72
+      },
+      "totalUnits": 72
+    },
+    {
+      "description": "PLEATED COLLAR & CUFF POLO",
+      "category": "APPAREL",
+      "msrp": 120,
+      "colors": {
+        "SNOW": 70
+      },
+      "sizes": {
+        "S": 70
+      },
+      "totalUnits": 70
+    },
+    {
+      "description": "MOTHER GOLFER CREWS WEATER",
+      "category": "APPAREL",
+      "msrp": 225,
+      "colors": {
+        "TWILIGHT": 68
+      },
+      "sizes": {
+        "XS": 16,
+        "S": 36,
+        "M": 16
+      },
+      "totalUnits": 68
+    },
+    {
+      "description": "Ladies Plus Glove",
+      "category": "ACCESSORIES",
+      "msrp": 40,
+      "colors": {
+        "S/DGP": 67
+      },
+      "sizes": {
+        "S": 37,
+        "M": 26,
+        "M/L": 4
+      },
+      "totalUnits": 67
+    },
+    {
+      "description": "LUXE 4-WAY STRETCH TWILL STRAIGHT LEG TROUSER",
+      "category": "APPAREL",
+      "msrp": 190,
+      "colors": {
+        "SNOW": 37,
+        "STONE": 30
+      },
+      "sizes": {
+        "2": 32,
+        "NA": 35
+      },
+      "totalUnits": 67
+    },
+    {
+      "description": "LADIES LADIES CAP TOE GALLIVANTER",
+      "category": "FOOTWEAR",
+      "msrp": 225,
+      "colors": {
+        "S/ONX": 66
+      },
+      "sizes": {
+        "7": 30,
+        "8": 5,
+        "7.5": 24,
+        "8.5": 7
+      },
+      "totalUnits": 66
+    },
+    {
+      "description": "EFFORTLESS SKORT",
+      "category": "APPAREL",
+      "msrp": 125,
+      "colors": {
+        "TWILIGHT": 2,
+        "SNOW": 2,
+        "ONYX": 60
+      },
+      "sizes": {
+        "M": 20,
+        "XS": 20,
+        "S": 24
+      },
+      "totalUnits": 64
+    },
+    {
+      "description": "STRIPEDHEARTG'SSN",
+      "category": "ACCESSORIES",
+      "msrp": 45,
+      "colors": {
+        "BLUSH": 62
+      },
+      "sizes": {
+        "OSFA": 62
+      },
+      "totalUnits": 62
+    },
+    {
+      "description": "SKULL KNEE HIGH",
+      "category": "ACCESSORIES",
+      "msrp": 24,
+      "colors": {
+        "TWILIGHT": 60
+      },
+      "sizes": {
+        "S/M": 60
+      },
+      "totalUnits": 60
+    },
+    {
+      "description": "Women OFFSET GRADIENT STRIPE RIB COLLAR SILKY TECH NYLON POLO",
+      "category": "APPAREL",
+      "msrp": 120,
+      "colors": {
+        "CHARCOAL HEATHER GREY": 55
+      },
+      "sizes": {
+        "XS": 10,
+        "S": 20,
+        "M": 20,
+        "L": 5
+      },
+      "totalUnits": 55
+    },
+    {
+      "description": "FORE SNAPBACK",
+      "category": "HEADWEAR",
+      "msrp": 35,
+      "colors": {
+        "SNOW": 52
+      },
+      "sizes": {
+        "OS": 52
+      },
+      "totalUnits": 52
+    },
+    {
+      "description": "MENS CORE 5 POCKETS",
+      "category": "APPAREL",
+      "msrp": 140,
+      "colors": {
+        "TWILIGHT": 17,
+        "STONE": 17,
+        "ONYX": 17
+      },
+      "sizes": {
+        "32": 15,
+        "34": 21,
+        "36": 15
+      },
+      "totalUnits": 51
+    },
+    {
+      "description": "FEATHERWEIGHT ZIP POLO",
+      "category": "APPAREL",
+      "msrp": 120,
+      "colors": {
+        "TWILIGHT": 24,
+        "LILAC": 26
+      },
+      "sizes": {
+        "S": 20,
+        "M": 20,
+        "L": 10
+      },
+      "totalUnits": 50
+    },
+    {
+      "description": "LA KNEE HIGH SOCK",
+      "category": "ACCESSORIES",
+      "msrp": 24,
+      "colors": {
+        "TWILIGHT": 50
+      },
+      "sizes": {
+        "S/M": 25,
+        "M/L": 25
+      },
+      "totalUnits": 50
+    },
+    {
+      "description": "Men DAYTONA PLUS",
+      "category": "ACCESSORIES",
+      "msrp": 350,
+      "colors": {
+        "STONE": 49
+      },
+      "sizes": {
+        "OS": 49
+      },
+      "totalUnits": 49
+    },
+    {
+      "description": "MENS QRT 1 PICKLE SHOE",
+      "category": "FOOTWEAR",
+      "msrp": 250,
+      "colors": {
+        "SNOW": 43
+      },
+      "sizes": {
+        "8": 1,
+        "9": 5,
+        "10": 11,
+        "8.5": 4,
+        "9.5": 17,
+        "10.5": 5
+      },
+      "totalUnits": 43
+    },
+    {
+      "description": "FULL-ZIP BOMBER SWEATER",
+      "category": "APPAREL",
+      "msrp": 325,
+      "colors": {
+        "TWILIGHT": 40
+      },
+      "sizes": {
+        "XS": 10,
+        "S": 20,
+        "M": 10
+      },
+      "totalUnits": 40
+    },
+    {
+      "description": "MENS MENS HYBRID SHORTS",
+      "category": "APPAREL",
+      "msrp": 145,
+      "colors": {
+        "CHARCOAL CAMO": 17,
+        "STONE": 17
+      },
+      "sizes": {
+        "32": 10,
+        "34": 14,
+        "36": 10
+      },
+      "totalUnits": 34
+    },
+    {
+      "description": "LADIES GROSGRAIN GALLIVANTER",
+      "category": "FOOTWEAR",
+      "msrp": 225,
+      "colors": {
+        "NA": 31
+      },
+      "sizes": {
+        "8": 4,
+        "9": 9,
+        "10": 9,
+        "8.5": 4,
+        "9.5": 5
+      },
+      "totalUnits": 31
+    },
+    {
+      "description": "ICON CAMO SHORT SLEEVE 1/4 ZIP",
+      "category": "APPAREL",
+      "msrp": 120,
+      "colors": {
+        "ICEBC": 30
+      },
+      "sizes": {
+        "XS": 8,
+        "S": 14,
+        "M": 8
+      },
+      "totalUnits": 30
+    },
+    {
+      "description": "V NECK SWEATER",
+      "category": "APPAREL",
+      "msrp": 250,
+      "colors": {
+        "BPRNT": 30
+      },
+      "sizes": {
+        "XS": 10,
+        "S": 15,
+        "M": 5
+      },
+      "totalUnits": 30
+    },
+    {
+      "description": "RELAXED FIT CREWNECK SWEATER",
+      "category": "APPAREL",
+      "msrp": 250,
+      "colors": {
+        "TWILIGHT": 30
+      },
+      "sizes": {
+        "XS": 10,
+        "S": 15,
+        "M": 5
+      },
+      "totalUnits": 30
+    },
+    {
+      "description": "FEATHERWEIGHT FULL ZIP",
+      "category": "APPAREL",
+      "msrp": 155,
+      "colors": {
+        "ONYX": 30
+      },
+      "sizes": {
+        "S": 10,
+        "M": 10,
+        "L": 10
+      },
+      "totalUnits": 30
+    },
+    {
+      "description": "CARROLL HYBRID JACKET",
+      "category": "APPAREL",
+      "msrp": 255,
+      "colors": {
+        "TWILIGHT": 30
+      },
+      "sizes": {
+        "S": 10,
+        "M": 10,
+        "L": 10
+      },
+      "totalUnits": 30
+    },
+    {
+      "description": "Women  WOMEN'S ESSENTIAL GLOVE",
+      "category": "ACCESSORIES",
+      "msrp": 35,
+      "colors": {
+        "BLUSH": 30
+      },
+      "sizes": {
+        "L": 30
+      },
+      "totalUnits": 30
+    },
+    {
+      "description": "MENS PERF QUARTER G",
+      "category": "FOOTWEAR",
+      "msrp": 225,
+      "colors": {
+        "NIMBUS": 29
+      },
+      "sizes": {
+        "11": 7,
+        "12": 7,
+        "11.5": 11,
+        "12.5": 4
+      },
+      "totalUnits": 29
+    },
+    {
+      "description": "DEBOSSED SKULL TRANSPORTER TOUR CARRY BAG",
+      "category": "ACCESSORIES",
+      "msrp": 415,
+      "colors": {
+        "ONYX": 25
+      },
+      "sizes": {
+        "OS": 25
+      },
+      "totalUnits": 25
+    },
+    {
+      "description": "MENS MG4+",
+      "category": "FOOTWEAR",
+      "msrp": 225,
+      "colors": {
+        "SNOW/BLUEPRINT": 7,
+        "SNOW": 18
+      },
+      "sizes": {
+        "7": 1,
+        "8": 3,
+        "8.5": 4,
+        "7.5": 17
+      },
+      "totalUnits": 25
+    },
+    {
+      "description": "MAVERICK SKORT",
+      "category": "APPAREL",
+      "msrp": 145,
+      "colors": {
+        "SNOW": 22
+      },
+      "sizes": {
+        "2": 8,
+        "4": 8,
+        "6": 4,
+        "NA": 2
+      },
+      "totalUnits": 22
+    },
+    {
+      "description": "Women  LADIES COLOURBLOCK QUARTER G KILTIE DURF GOLF SHOE",
+      "category": "FOOTWEAR",
+      "msrp": 225,
+      "colors": {
+        "SNOW": 22
+      },
+      "sizes": {
+        "8": 10,
+        "7.5": 12
+      },
+      "totalUnits": 22
+    },
+    {
+      "description": "Men TRANSPORTER III TOUR CARRY BAG",
+      "category": "ACCESSORIES",
+      "msrp": 395,
+      "colors": {
+        "TWILIGHT": 21
+      },
+      "sizes": {
+        "OS": 21
+      },
+      "totalUnits": 21
+    },
+    {
+      "description": "COLOUR BLOCK 1/4 ZIP SWEATER",
+      "category": "APPAREL",
+      "msrp": 250,
+      "colors": {
+        "HGR": 20
+      },
+      "sizes": {
+        "XS": 20
+      },
+      "totalUnits": 20
+    },
+    {
+      "description": "PLEATED COLLAR POLO",
+      "category": "APPAREL",
+      "msrp": 120,
+      "colors": {
+        "SNOW": 16
+      },
+      "sizes": {
+        "XS": 4,
+        "S": 8,
+        "M": 4
+      },
+      "totalUnits": 16
+    },
+    {
+      "description": "Women  LADIES KILTIE DISTRUPTOR",
+      "category": "FOOTWEAR",
+      "msrp": 225,
+      "colors": {
+        "SNOW": 15
+      },
+      "sizes": {
+        "7": 10,
+        "7.5": 5
+      },
+      "totalUnits": 15
+    },
+    {
+      "description": "LADIES FEATHERWEIGHT SLEEVELESS POLO",
+      "category": "APPAREL",
+      "msrp": 110,
+      "colors": {
+        "BLUSH": 15
+      },
+      "sizes": {
+        "L": 9,
+        "XL": 6
+      },
+      "totalUnits": 15
+    },
+    {
+      "description": "SADDLE GALLIVANTER",
+      "category": "FOOTWEAR",
+      "msrp": 225,
+      "colors": {
+        "SNOW/TWILIGHT": 12
+      },
+      "sizes": {
+        "8": 3,
+        "8.5": 3,
+        "10.5": 6
+      },
+      "totalUnits": 12
+    },
+    {
+      "description": "MENS MG4+",
+      "category": "FOOTWEAR",
+      "msrp": 195,
+      "colors": {
+        "SNOW": 11,
+        "TWILIGHT": 1
+      },
+      "sizes": {
+        "8": 6,
+        "8.5": 5,
+        "7.5": 1
+      },
+      "totalUnits": 12
+    },
+    {
+      "description": "MENS CAMO KNIT TUXEDO",
+      "category": "FOOTWEAR",
+      "msrp": 225,
+      "colors": {
+        "ONYX": 12
+      },
+      "sizes": {
+        "9": 3,
+        "10": 2,
+        "11": 3,
+        "12": 2,
+        "13": 2
+      },
+      "totalUnits": 12
+    },
+    {
+      "description": "SIDE STRIPE TROUSER",
+      "category": "APPAREL",
+      "msrp": 165,
+      "colors": {
+        "NA": 11
+      },
+      "sizes": {
+        "4": 8,
+        "6": 3
+      },
+      "totalUnits": 11
+    },
+    {
+      "description": "Men TOUR BAG",
+      "category": "ACCESSORIES",
+      "msrp": 800,
+      "colors": {
+        "SNOW": 10
+      },
+      "sizes": {
+        "OS": 10
+      },
+      "totalUnits": 10
+    },
+    {
+      "description": "Men MID SIZE STAFF",
+      "category": "ACCESSORIES",
+      "msrp": 550,
+      "colors": {
+        "ONYX": 10
+      },
+      "sizes": {
+        "OS": 10
+      },
+      "totalUnits": 10
+    },
+    {
+      "description": "PLEATED COLLAR SLEEVLESS POLO",
+      "category": "APPAREL",
+      "msrp": 110,
+      "colors": {
+        "SNOW": 8
+      },
+      "sizes": {
+        "XS": 3,
+        "S": 3,
+        "M": 2
+      },
+      "totalUnits": 8
+    },
+    {
+      "description": "A LINE SKORT",
+      "category": "APPAREL",
+      "msrp": 145,
+      "colors": {
+        "TWILIGHT": 5
+      },
+      "sizes": {
+        "XS": 3,
+        "XL": 2
+      },
+      "totalUnits": 5
+    },
+    {
+      "description": "HYBRID TECH INTERLOCK MOTO JACKET",
+      "category": "APPAREL",
+      "msrp": 295,
+      "colors": {
+        "TWILIGHT": 5
+      },
+      "sizes": {
+        "L": 3,
+        "XL": 2
+      },
+      "totalUnits": 5
+    },
+    {
+      "description": "MENS COLLECTION GALLIVANTER",
+      "category": "FOOTWEAR",
+      "msrp": 225,
+      "colors": {
+        "SNOW / MONUMENT": 5
+      },
+      "sizes": {
+        "8": 2,
+        "9": 2,
+        "10": 1
+      },
+      "totalUnits": 5
+    },
+    {
+      "description": "MENS GALLIVANTER G/LOCK",
+      "category": "FOOTWEAR",
+      "msrp": 250,
+      "colors": {
+        "TWILIGHT CAMO": 5
+      },
+      "sizes": {
+        "9": 2,
+        "10": 1,
+        "11": 1,
+        "12": 1
+      },
+      "totalUnits": 5
+    },
+    {
+      "description": "NOT APPLICABLE TRANSPORTER TOUR CARRY BAG",
+      "category": "ACCESSORIES",
+      "msrp": 395,
+      "colors": {
+        "COGNAC": 4
+      },
+      "sizes": {
+        "OS": 4
+      },
+      "totalUnits": 4
+    },
+    {
+      "description": "MENS G/DRIVE",
+      "category": "FOOTWEAR",
+      "msrp": 250,
+      "colors": {
+        "SNOW": 4
+      },
+      "sizes": {
+        "10": 1,
+        "12": 3
+      },
+      "totalUnits": 4
+    },
+    {
+      "description": "LADIES KILTIE DISRUPTOR",
+      "category": "FOOTWEAR",
+      "msrp": 225,
+      "colors": {
+        "SNOW/CLOVER": 1
+      },
+      "sizes": {
+        "11": 1
+      },
+      "totalUnits": 1
+    },
+    {
+      "description": "STRIPE GALLIVANTER",
+      "category": "FOOTWEAR",
+      "msrp": 225,
+      "colors": {
+        "SNOW/POPPY": 1
+      },
+      "sizes": {
+        "10": 1
+      },
+      "totalUnits": 1
+    },
+    {
+      "description": "WOMENS GROSSGRAIN",
+      "category": "FOOTWEAR",
+      "msrp": 225,
+      "colors": {
+        "SNOW / MONUMENT": 1
+      },
+      "sizes": {
+        "10.5": 1
+      },
+      "totalUnits": 1
+    },
+    {
+      "description": "MENS GALLIVANTER CAMO",
+      "category": "FOOTWEAR",
+      "msrp": 225,
+      "colors": {
+        "SNOW/TWILIGHT": 1
+      },
+      "sizes": {
+        "11": 1
+      },
+      "totalUnits": 1
+    }
+  ],
+  "allSkus": [
+    {
+      "itemCode": "G4AC0A24",
+      "description": "DAYTONA PLUS CARRY BAG",
+      "gender": "NA",
+      "color": "SNOW",
+      "upc": 192938324355,
+      "size": "OS",
+      "category": "ACCESSORIES",
+      "coo": "CN",
+      "quantity": 98,
+      "msrp": 375
+    },
+    {
+      "itemCode": "G4AC0A24",
+      "description": "DAYTONA PLUS CARRY BAG",
+      "gender": "NA",
+      "color": "TWILIGHT",
+      "upc": 192938324362,
+      "size": "OS",
+      "category": "ACCESSORIES",
+      "coo": "CN",
+      "quantity": 198,
+      "msrp": 375
+    },
+    {
+      "itemCode": "G4AF22H06XS",
+      "description": "STRIPEDHEARTG'SSN",
+      "gender": "NA",
+      "color": "BLUSH",
+      "upc": 192938216629,
+      "size": "OSFA",
+      "category": "ACCESSORIES",
+      "coo": "BD",
+      "quantity": 62,
+      "msrp": 45
+    },
+    {
+      "itemCode": "G4AF23A24",
+      "description": "DAYTONA PLUS CARRY BAG",
+      "gender": "NA",
+      "color": "SEAGLASS",
+      "upc": 192938324423,
+      "size": "OS",
+      "category": "ACCESSORIES",
+      "coo": "CN",
+      "quantity": 98,
+      "msrp": 375
+    },
+    {
+      "itemCode": "G4AF23A30",
+      "description": "Women EXPLODED CAMO LIGHTWEIGHT CARRY BAG",
+      "gender": "Women",
+      "color": "STONE",
+      "upc": 192938341260,
+      "size": "OS",
+      "category": "ACCESSORIES",
+      "coo": "CN",
+      "quantity": 98,
+      "msrp": 365
+    },
+    {
+      "itemCode": "G4AS21A20",
+      "description": "Men TRANSPORTER III TOUR CARRY BAG",
+      "gender": "Men",
+      "color": "TWILIGHT",
+      "upc": 192938140764,
+      "size": "OS",
+      "category": "ACCESSORIES",
+      "coo": "CN",
+      "quantity": 21,
+      "msrp": 395
+    },
+    {
+      "itemCode": "G4AS21H39",
+      "description": "TONAL SNAPBACK",
+      "gender": "NA",
+      "color": "BLOSSOM",
+      "upc": 192938149071,
+      "size": "OS",
+      "category": "HEADWEAR",
+      "coo": "BD",
+      "quantity": 30,
+      "msrp": 45
+    },
+    {
+      "itemCode": "G4AS21H39",
+      "description": "TONAL SNAPBACK",
+      "gender": "NA",
+      "color": "BLUSH",
+      "upc": 192938149088,
+      "size": "OS",
+      "category": "HEADWEAR",
+      "coo": "BD",
+      "quantity": 30,
+      "msrp": 45
+    },
+    {
+      "itemCode": "G4AS21H39",
+      "description": "TONAL SNAPBACK",
+      "gender": "NA",
+      "color": "CHARCOAL",
+      "upc": 192938149095,
+      "size": "OS",
+      "category": "HEADWEAR",
+      "coo": "BD",
+      "quantity": 30,
+      "msrp": 45
+    },
+    {
+      "itemCode": "G4AS22A20",
+      "description": "TRANSPORTER TOUR CARRY BAG",
+      "gender": "NA",
+      "color": "SNOW",
+      "upc": 192938195788,
+      "size": "OS",
+      "category": "ACCESSORIES",
+      "coo": "CN",
+      "quantity": 214,
+      "msrp": 395
+    },
+    {
+      "itemCode": "G4AS22A21",
+      "description": "Men TOUR BAG",
+      "gender": "Men",
+      "color": "SNOW",
+      "upc": 192938195764,
+      "size": "OS",
+      "category": "ACCESSORIES",
+      "coo": "CN",
+      "quantity": 10,
+      "msrp": 800
+    },
+    {
+      "itemCode": "G4AS22A24",
+      "description": "DAYTONA PLUS 4-WAY TOP",
+      "gender": "NA",
+      "color": "ONYX",
+      "upc": 192938195801,
+      "size": "OS",
+      "category": "ACCESSORIES",
+      "coo": "CN",
+      "quantity": 188,
+      "msrp": 350
+    },
+    {
+      "itemCode": "G4AS22A24",
+      "description": "Men DAYTONA PLUS 4-WAY TOP",
+      "gender": "Men",
+      "color": "SNOW",
+      "upc": 192938195818,
+      "size": "OS",
+      "category": "ACCESSORIES",
+      "coo": "CN",
+      "quantity": 293,
+      "msrp": 350
+    },
+    {
+      "itemCode": "G4AS22A24",
+      "description": "Men DAYTONA PLUS 4-WAY TOP",
+      "gender": "Men",
+      "color": "PINE",
+      "upc": 192938195825,
+      "size": "OS",
+      "category": "ACCESSORIES",
+      "coo": "CN",
+      "quantity": 109,
+      "msrp": 350
+    },
+    {
+      "itemCode": "G4AS22A24",
+      "description": "Men DAYTONA PLUS",
+      "gender": "Men",
+      "color": "STONE",
+      "upc": 192938195829,
+      "size": "OS",
+      "category": "ACCESSORIES",
+      "coo": "CN",
+      "quantity": 49,
+      "msrp": 350
+    },
+    {
+      "itemCode": "G4AS22A24",
+      "description": "Men DAYTONA PLUS 4-WAY TOP",
+      "gender": "Men",
+      "color": "TWILIGHT",
+      "upc": 192938195863,
+      "size": "OS",
+      "category": "ACCESSORIES",
+      "coo": "CN",
+      "quantity": 159,
+      "msrp": 350
+    },
+    {
+      "itemCode": "G4AS22A26",
+      "description": "Men MID SIZE STAFF",
+      "gender": "Men",
+      "color": "ONYX",
+      "upc": 192938195832,
+      "size": "OS",
+      "category": "ACCESSORIES",
+      "coo": "CN",
+      "quantity": 10,
+      "msrp": 550
+    },
+    {
+      "itemCode": "G4AS22A27",
+      "description": "DEBOSSED SKULL TRANSPORTER TOUR CARRY BAG",
+      "gender": "NA",
+      "color": "ONYX",
+      "upc": 192938195849,
+      "size": "OS",
+      "category": "ACCESSORIES",
+      "coo": "CN",
+      "quantity": 25,
+      "msrp": 415
+    },
+    {
+      "itemCode": "G4AS23A20",
+      "description": "NOT APPLICABLE TRANSPORTER TOUR CARRY BAG",
+      "gender": "NA",
+      "color": "COGNAC",
+      "upc": 192938248859,
+      "size": "OS",
+      "category": "ACCESSORIES",
+      "coo": "CN",
+      "quantity": 4,
+      "msrp": 395
+    },
+    {
+      "itemCode": "G4AS23A20",
+      "description": "TRANSPORTER III TOUR CARRY GOLF BAG 6-WAY TOP",
+      "gender": "NA",
+      "color": "SNOW",
+      "upc": 192938248866,
+      "size": "OS",
+      "category": "ACCESSORIES",
+      "coo": "CN",
+      "quantity": 419,
+      "msrp": 395
+    },
+    {
+      "itemCode": "G4AS23A23",
+      "description": "KILLER LUXE GOLF BAG 4-WAY TOP",
+      "gender": "NA",
+      "color": "ONYX",
+      "upc": 192938248880,
+      "size": "OS",
+      "category": "ACCESSORIES",
+      "coo": "CN",
+      "quantity": 139,
+      "msrp": 415
+    },
+    {
+      "itemCode": "G4AS23A24",
+      "description": "DAYTONA PLUS 4-WAY TOP",
+      "gender": "NA",
+      "color": "KNOCKOUT PINK",
+      "upc": 192938248897,
+      "size": "OS",
+      "category": "ACCESSORIES",
+      "coo": "CN",
+      "quantity": 9,
+      "msrp": 350
+    },
+    {
+      "itemCode": "G4AS23A27",
+      "description": "TRANSPORTER TOUR CARRY GOLF BAG 14-WAY TOP",
+      "gender": "NA",
+      "color": "TWILIGHT",
+      "upc": 192938248910,
+      "size": "OS",
+      "category": "ACCESSORIES",
+      "coo": "CN",
+      "quantity": 145,
+      "msrp": 415
+    },
+    {
+      "itemCode": "G4AS23A29",
+      "description": "LIGHTWEIGHT GOLF BAG 4-WAY TOP",
+      "gender": "NA",
+      "color": "RUBY",
+      "upc": 192938248934,
+      "size": "OS",
+      "category": "ACCESSORIES",
+      "coo": "CN",
+      "quantity": 88,
+      "msrp": 365
+    },
+    {
+      "itemCode": "G4AS23A30",
+      "description": "LIGHTWEIGHT GOLF BAG 4-WAY TOP",
+      "gender": "NA",
+      "color": "ONYX CAMO",
+      "upc": 192938248941,
+      "size": "OS",
+      "category": "ACCESSORIES",
+      "coo": "CN",
+      "quantity": 38,
+      "msrp": 365
+    },
+    {
+      "itemCode": "G4AS23A31",
+      "description": "LIGHTWEIGHT GOLF BAG 4-WAY TOP",
+      "gender": "NA",
+      "color": "TWILIGHT",
+      "upc": 192938248958,
+      "size": "OS",
+      "category": "ACCESSORIES",
+      "coo": "CN",
+      "quantity": 38,
+      "msrp": 365
+    },
+    {
+      "itemCode": "G4AS23H04XS",
+      "description": "FORE SNAPBACK",
+      "gender": "NA",
+      "color": "SNOW",
+      "upc": 192938248170,
+      "size": "OS",
+      "category": "HEADWEAR",
+      "coo": "BD",
+      "quantity": 52,
+      "msrp": 35
+    },
+    {
+      "itemCode": "G4AS23H06XS",
+      "description": "STRIPED HEART G'S SN",
+      "gender": "NA",
+      "color": "SKY",
+      "upc": 192938248187,
+      "size": "OS",
+      "category": "HEADWEAR",
+      "coo": "BD",
+      "quantity": 72,
+      "msrp": 35
+    },
+    {
+      "itemCode": "G4LA23EF13",
+      "description": "KILTIE GALLIVANTER",
+      "gender": "NA",
+      "color": "SNOW",
+      "upc": 192938291701,
+      "size": "6.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 232,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4LA23EF13",
+      "description": "KILTIE GALLIVANTER",
+      "gender": "NA",
+      "color": "SNOW",
+      "upc": 192938291718,
+      "size": "7",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 492,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4LA23EF13",
+      "description": "KILTIE GALLIVANTER",
+      "gender": "NA",
+      "color": "SNOW",
+      "upc": 192938291725,
+      "size": "7.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 562,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4LA23EF13",
+      "description": "KILTIE GALLIVANTER",
+      "gender": "NA",
+      "color": "SNOW",
+      "upc": 192938291732,
+      "size": "8",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 394,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4LA23EF13",
+      "description": "KILTIE GALLIVANTER",
+      "gender": "NA",
+      "color": "SNOW",
+      "upc": 192938291749,
+      "size": "8.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 132,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4LA23EF50",
+      "description": "Women  LADIES KILTIE DISTRUPTOR",
+      "gender": "Women",
+      "color": "SNOW",
+      "upc": 192938292791,
+      "size": "7",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 10,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4LA23EF50",
+      "description": "Women  LADIES KILTIE DISTRUPTOR",
+      "gender": "Women",
+      "color": "SNOW",
+      "upc": 192938292807,
+      "size": "7.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 5,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4LC0G01",
+      "description": "Ladies Collection Glove",
+      "gender": "NA",
+      "color": "LAVENDER",
+      "upc": 192938001003,
+      "size": "XS",
+      "category": "ACCESSORIES",
+      "coo": "ID",
+      "quantity": 175,
+      "msrp": 35
+    },
+    {
+      "itemCode": "G4LC0G01",
+      "description": "Ladies Collection Glove",
+      "gender": "NA",
+      "color": "BLOSSOM",
+      "upc": 849797003951,
+      "size": "M",
+      "category": "ACCESSORIES",
+      "coo": "ID",
+      "quantity": 43,
+      "msrp": 35
+    },
+    {
+      "itemCode": "G4LC0G01",
+      "description": "Ladies Collection Glove",
+      "gender": "NA",
+      "color": "BLOSSOM",
+      "upc": 849797003968,
+      "size": "M/L",
+      "category": "ACCESSORIES",
+      "coo": "ID",
+      "quantity": 91,
+      "msrp": 35
+    },
+    {
+      "itemCode": "G4LC0G01",
+      "description": "Ladies Collection Glove",
+      "gender": "NA",
+      "color": "Clover",
+      "upc": 849797006389,
+      "size": "M/L",
+      "category": "ACCESSORIES",
+      "coo": "ID",
+      "quantity": 5,
+      "msrp": 35
+    },
+    {
+      "itemCode": "G4LC0G01",
+      "description": "Ladies Collection Glove",
+      "gender": "NA",
+      "color": "LAVENDER",
+      "upc": 849797006709,
+      "size": "S",
+      "category": "ACCESSORIES",
+      "coo": "ID",
+      "quantity": 148,
+      "msrp": 35
+    },
+    {
+      "itemCode": "G4LC0G01",
+      "description": "Ladies Collection Glove",
+      "gender": "NA",
+      "color": "LAVENDER",
+      "upc": 849797006716,
+      "size": "M",
+      "category": "ACCESSORIES",
+      "coo": "ID",
+      "quantity": 220,
+      "msrp": 35
+    },
+    {
+      "itemCode": "G4LC0G01",
+      "description": "Ladies Collection Glove",
+      "gender": "NA",
+      "color": "LAVENDER",
+      "upc": 849797006723,
+      "size": "M/L",
+      "category": "ACCESSORIES",
+      "coo": "ID",
+      "quantity": 177,
+      "msrp": 35
+    },
+    {
+      "itemCode": "G4LC0G01",
+      "description": "Ladies Collection Glove",
+      "gender": "NA",
+      "color": "ONYX",
+      "upc": 849797007034,
+      "size": "M/L",
+      "category": "ACCESSORIES",
+      "coo": "ID",
+      "quantity": 20,
+      "msrp": 35
+    },
+    {
+      "itemCode": "G4LC0G01",
+      "description": "Ladies Collection Glove",
+      "gender": "NA",
+      "color": "PATRIOT",
+      "upc": 849797007379,
+      "size": "M/L",
+      "category": "ACCESSORIES",
+      "coo": "ID",
+      "quantity": 30,
+      "msrp": 35
+    },
+    {
+      "itemCode": "G4LC0G57",
+      "description": "Ladies Seasonal Glove",
+      "gender": "NA",
+      "color": "OLEANDER",
+      "upc": 192938171430,
+      "size": "S",
+      "category": "ACCESSORIES",
+      "coo": "ID",
+      "quantity": 298,
+      "msrp": 35
+    },
+    {
+      "itemCode": "G4LC0G57",
+      "description": "Ladies Seasonal Glove",
+      "gender": "NA",
+      "color": "OLEANDER",
+      "upc": 192938171447,
+      "size": "M",
+      "category": "ACCESSORIES",
+      "coo": "ID",
+      "quantity": 257,
+      "msrp": 35
+    },
+    {
+      "itemCode": "G4LC0G57",
+      "description": "Ladies Seasonal Glove",
+      "gender": "NA",
+      "color": "OLEANDER",
+      "upc": 192938171454,
+      "size": "M/L",
+      "category": "ACCESSORIES",
+      "coo": "ID",
+      "quantity": 190,
+      "msrp": 35
+    },
+    {
+      "itemCode": "G4LC0G57",
+      "description": "Ladies Seasonal Glove",
+      "gender": "NA",
+      "color": "SUNSHINE",
+      "upc": 192938171522,
+      "size": "S",
+      "category": "ACCESSORIES",
+      "coo": "ID",
+      "quantity": 223,
+      "msrp": 35
+    },
+    {
+      "itemCode": "G4LC0G57",
+      "description": "Ladies Seasonal Glove",
+      "gender": "NA",
+      "color": "SUNSHINE",
+      "upc": 192938171539,
+      "size": "M",
+      "category": "ACCESSORIES",
+      "coo": "ID",
+      "quantity": 137,
+      "msrp": 35
+    },
+    {
+      "itemCode": "G4LC0G57",
+      "description": "Ladies Seasonal Glove",
+      "gender": "NA",
+      "color": "SUNSHINE",
+      "upc": 192938171546,
+      "size": "M/L",
+      "category": "ACCESSORIES",
+      "coo": "ID",
+      "quantity": 43,
+      "msrp": 35
+    },
+    {
+      "itemCode": "G4LC0G57",
+      "description": "Ladies Seasonal Glove",
+      "gender": "NA",
+      "color": "OLEANDER",
+      "upc": 192938206545,
+      "size": "XS",
+      "category": "ACCESSORIES",
+      "coo": "ID",
+      "quantity": 92,
+      "msrp": 35
+    },
+    {
+      "itemCode": "G4LC0G57",
+      "description": "Ladies Seasonal Glove",
+      "gender": "NA",
+      "color": "SUNSHINE",
+      "upc": 192938206552,
+      "size": "XS",
+      "category": "ACCESSORIES",
+      "coo": "ID",
+      "quantity": 67,
+      "msrp": 35
+    },
+    {
+      "itemCode": "G4LC0K861",
+      "description": "LADIES FEATHERWEIGHT SLEEVELESS POLO",
+      "gender": "NA",
+      "color": "BLUSH",
+      "upc": 192938275602,
+      "size": "L",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 9,
+      "msrp": 110
+    },
+    {
+      "itemCode": "G4LC0K861",
+      "description": "LADIES FEATHERWEIGHT SLEEVELESS POLO",
+      "gender": "NA",
+      "color": "BLUSH",
+      "upc": 192938275619,
+      "size": "XL",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 6,
+      "msrp": 110
+    },
+    {
+      "itemCode": "G4LC0K864",
+      "description": "FEATHERWEIGHT SILKY TECH NYLON FULLZIP MIDLAYER",
+      "gender": "NA",
+      "color": "ONYX",
+      "upc": 192938275824,
+      "size": "XS",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 30,
+      "msrp": 155
+    },
+    {
+      "itemCode": "G4LC0K864",
+      "description": "FEATHERWEIGHT SILKY TECH NYLON FULLZIP MIDLAYER",
+      "gender": "NA",
+      "color": "ONYX",
+      "upc": 192938275831,
+      "size": "S",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 62,
+      "msrp": 155
+    },
+    {
+      "itemCode": "G4LC0K864",
+      "description": "FEATHERWEIGHT SILKY TECH NYLON FULLZIP MIDLAYER",
+      "gender": "NA",
+      "color": "ONYX",
+      "upc": 192938275848,
+      "size": "M",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 28,
+      "msrp": 155
+    },
+    {
+      "itemCode": "G4LC20EF04",
+      "description": "LADIES LADIES CAP TOE GALLIVANTER",
+      "gender": "NA",
+      "color": "S/ONX",
+      "upc": 192938076452,
+      "size": "7",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 30,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4LC20EF04",
+      "description": "LADIES LADIES CAP TOE GALLIVANTER",
+      "gender": "NA",
+      "color": "S/ONX",
+      "upc": 192938076469,
+      "size": "7.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 24,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4LC20EF04",
+      "description": "LADIES LADIES CAP TOE GALLIVANTER",
+      "gender": "NA",
+      "color": "S/ONX",
+      "upc": 192938076476,
+      "size": "8",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 5,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4LC20EF04",
+      "description": "LADIES LADIES CAP TOE GALLIVANTER",
+      "gender": "NA",
+      "color": "S/ONX",
+      "upc": 192938076483,
+      "size": "8.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 7,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4LF22A28KH",
+      "description": "SKULL KNEE HIGH",
+      "gender": "NA",
+      "color": "TWILIGHT",
+      "upc": 192938231660,
+      "size": "S/M",
+      "category": "ACCESSORIES",
+      "coo": "CN",
+      "quantity": 60,
+      "msrp": 24
+    },
+    {
+      "itemCode": "G4LF22B106",
+      "description": "SIDE STRIPE TROUSER",
+      "gender": "NA",
+      "color": "NA",
+      "upc": 192938235811,
+      "size": "4",
+      "category": "APPAREL",
+      "coo": "VN",
+      "quantity": 8,
+      "msrp": 165
+    },
+    {
+      "itemCode": "G4LF22B106",
+      "description": "SIDE STRIPE TROUSER",
+      "gender": "NA",
+      "color": "NA",
+      "upc": 192938235828,
+      "size": "6",
+      "category": "APPAREL",
+      "coo": "VN",
+      "quantity": 3,
+      "msrp": 165
+    },
+    {
+      "itemCode": "G4LF22B10A",
+      "description": "MAVERICK SKORT",
+      "gender": "NA",
+      "color": "SNOW",
+      "upc": 192938305347,
+      "size": "2",
+      "category": "APPAREL",
+      "coo": "TH",
+      "quantity": 8,
+      "msrp": 145
+    },
+    {
+      "itemCode": "G4LF22B10A",
+      "description": "MAVERICK SKORT",
+      "gender": "NA",
+      "color": "SNOW",
+      "upc": 192938305354,
+      "size": "4",
+      "category": "APPAREL",
+      "coo": "TH",
+      "quantity": 8,
+      "msrp": 145
+    },
+    {
+      "itemCode": "G4LF22B10A",
+      "description": "MAVERICK SKORT",
+      "gender": "NA",
+      "color": "SNOW",
+      "upc": 192938305361,
+      "size": "6",
+      "category": "APPAREL",
+      "coo": "TH",
+      "quantity": 4,
+      "msrp": 145
+    },
+    {
+      "itemCode": "G4LF22B10A",
+      "description": "MAVERICK SKORT",
+      "gender": "NA",
+      "color": "SNOW",
+      "upc": 192938305408,
+      "size": "NA",
+      "category": "APPAREL",
+      "coo": "TH",
+      "quantity": 2,
+      "msrp": 145
+    },
+    {
+      "itemCode": "G4LF22K13",
+      "description": "ICON CAMO SHORT SLEEVE 1/4 ZIP",
+      "gender": "NA",
+      "color": "ICEBC",
+      "upc": 192938248620,
+      "size": "XS",
+      "category": "APPAREL",
+      "coo": "TH",
+      "quantity": 8,
+      "msrp": 120
+    },
+    {
+      "itemCode": "G4LF22K13",
+      "description": "ICON CAMO SHORT SLEEVE 1/4 ZIP",
+      "gender": "NA",
+      "color": "ICEBC",
+      "upc": 192938248637,
+      "size": "S",
+      "category": "APPAREL",
+      "coo": "TH",
+      "quantity": 14,
+      "msrp": 120
+    },
+    {
+      "itemCode": "G4LF22K13",
+      "description": "ICON CAMO SHORT SLEEVE 1/4 ZIP",
+      "gender": "NA",
+      "color": "ICEBC",
+      "upc": 192938248644,
+      "size": "M",
+      "category": "APPAREL",
+      "coo": "TH",
+      "quantity": 8,
+      "msrp": 120
+    },
+    {
+      "itemCode": "G4LF22K132",
+      "description": "PLEATED COLLAR POLO",
+      "gender": "NA",
+      "color": "SNOW",
+      "upc": 192938227007,
+      "size": "XS",
+      "category": "APPAREL",
+      "coo": "(blank)",
+      "quantity": 4,
+      "msrp": 120
+    },
+    {
+      "itemCode": "G4LF22K132",
+      "description": "PLEATED COLLAR POLO",
+      "gender": "NA",
+      "color": "SNOW",
+      "upc": 192938227014,
+      "size": "S",
+      "category": "APPAREL",
+      "coo": "(blank)",
+      "quantity": 8,
+      "msrp": 120
+    },
+    {
+      "itemCode": "G4LF22K132",
+      "description": "PLEATED COLLAR POLO",
+      "gender": "NA",
+      "color": "SNOW",
+      "upc": 192938227021,
+      "size": "M",
+      "category": "APPAREL",
+      "coo": "(blank)",
+      "quantity": 4,
+      "msrp": 120
+    },
+    {
+      "itemCode": "G4LF22S27A",
+      "description": "V NECK SWEATER",
+      "gender": "NA",
+      "color": "BPRNT",
+      "upc": 192938250746,
+      "size": "XS",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 10,
+      "msrp": 250
+    },
+    {
+      "itemCode": "G4LF22S27A",
+      "description": "V NECK SWEATER",
+      "gender": "NA",
+      "color": "BPRNT",
+      "upc": 192938250753,
+      "size": "S",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 15,
+      "msrp": 250
+    },
+    {
+      "itemCode": "G4LF22S27A",
+      "description": "V NECK SWEATER",
+      "gender": "NA",
+      "color": "BPRNT",
+      "upc": 192938250760,
+      "size": "M",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 5,
+      "msrp": 250
+    },
+    {
+      "itemCode": "G4LF22S29A",
+      "description": "RELAXED FIT CREWNECK SWEATER",
+      "gender": "NA",
+      "color": "TWILIGHT",
+      "upc": 192938250845,
+      "size": "XS",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 10,
+      "msrp": 250
+    },
+    {
+      "itemCode": "G4LF22S29A",
+      "description": "RELAXED FIT CREWNECK SWEATER",
+      "gender": "NA",
+      "color": "TWILIGHT",
+      "upc": 192938250852,
+      "size": "S",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 15,
+      "msrp": 250
+    },
+    {
+      "itemCode": "G4LF22S29A",
+      "description": "RELAXED FIT CREWNECK SWEATER",
+      "gender": "NA",
+      "color": "TWILIGHT",
+      "upc": 192938250869,
+      "size": "M",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 5,
+      "msrp": 250
+    },
+    {
+      "itemCode": "G4LF22S33A",
+      "description": "FULL-ZIP BOMBER SWEATER",
+      "gender": "NA",
+      "color": "TWILIGHT",
+      "upc": 192938250944,
+      "size": "XS",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 10,
+      "msrp": 325
+    },
+    {
+      "itemCode": "G4LF22S33A",
+      "description": "FULL-ZIP BOMBER SWEATER",
+      "gender": "NA",
+      "color": "TWILIGHT",
+      "upc": 192938250951,
+      "size": "S",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 20,
+      "msrp": 325
+    },
+    {
+      "itemCode": "G4LF22S33A",
+      "description": "FULL-ZIP BOMBER SWEATER",
+      "gender": "NA",
+      "color": "TWILIGHT",
+      "upc": 192938250968,
+      "size": "M",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 10,
+      "msrp": 325
+    },
+    {
+      "itemCode": "G4LF23EF51",
+      "description": "Women  LADIES COLOURBLOCK QUARTER G KILTIE DURF GOLF SHOE",
+      "gender": "Women",
+      "color": "SNOW",
+      "upc": 192938327356,
+      "size": "7.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 12,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4LF23EF51",
+      "description": "Women  LADIES COLOURBLOCK QUARTER G KILTIE DURF GOLF SHOE",
+      "gender": "Women",
+      "color": "SNOW",
+      "upc": 192938327363,
+      "size": "8",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 10,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4LF23K506",
+      "description": "Women OFFSET GRADIENT STRIPE RIB COLLAR SILKY TECH NYLON POLO",
+      "gender": "Women",
+      "color": "CHARCOAL HEATHER GREY",
+      "upc": 192938312659,
+      "size": "XS",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 10,
+      "msrp": 120
+    },
+    {
+      "itemCode": "G4LF23K506",
+      "description": "Women OFFSET GRADIENT STRIPE RIB COLLAR SILKY TECH NYLON POLO",
+      "gender": "Women",
+      "color": "CHARCOAL HEATHER GREY",
+      "upc": 192938312666,
+      "size": "S",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 20,
+      "msrp": 120
+    },
+    {
+      "itemCode": "G4LF23K506",
+      "description": "Women OFFSET GRADIENT STRIPE RIB COLLAR SILKY TECH NYLON POLO",
+      "gender": "Women",
+      "color": "CHARCOAL HEATHER GREY",
+      "upc": 192938312673,
+      "size": "M",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 20,
+      "msrp": 120
+    },
+    {
+      "itemCode": "G4LF23K506",
+      "description": "Women OFFSET GRADIENT STRIPE RIB COLLAR SILKY TECH NYLON POLO",
+      "gender": "Women",
+      "color": "CHARCOAL HEATHER GREY",
+      "upc": 192938312680,
+      "size": "L",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 5,
+      "msrp": 120
+    },
+    {
+      "itemCode": "G4LF23O67",
+      "description": "CIRCLE G'S COATED NYLON QUILTED PUFFER VEST",
+      "gender": "NA",
+      "color": "STONE",
+      "upc": 192938336594,
+      "size": "XS",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 40,
+      "msrp": 475
+    },
+    {
+      "itemCode": "G4LF23O67",
+      "description": "CIRCLE G'S COATED NYLON QUILTED PUFFER VEST",
+      "gender": "NA",
+      "color": "STONE",
+      "upc": 192938336600,
+      "size": "S",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 40,
+      "msrp": 475
+    },
+    {
+      "itemCode": "G4LF23O67",
+      "description": "CIRCLE G'S COATED NYLON QUILTED PUFFER VEST",
+      "gender": "NA",
+      "color": "STONE",
+      "upc": 192938336617,
+      "size": "M",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 20,
+      "msrp": 475
+    },
+    {
+      "itemCode": "G4LS20B01",
+      "description": "EFFORTLESS SKORT",
+      "gender": "NA",
+      "color": "TWILIGHT",
+      "upc": 192938074724,
+      "size": "M",
+      "category": "APPAREL",
+      "coo": "VN",
+      "quantity": 2,
+      "msrp": 125
+    },
+    {
+      "itemCode": "G4LS20B01",
+      "description": "EFFORTLESS SKORT",
+      "gender": "NA",
+      "color": "SNOW",
+      "upc": 192938074823,
+      "size": "M",
+      "category": "APPAREL",
+      "coo": "VN",
+      "quantity": 2,
+      "msrp": 125
+    },
+    {
+      "itemCode": "G4LS20B01",
+      "description": "EFFORTLESS SKORT",
+      "gender": "NA",
+      "color": "ONYX",
+      "upc": 192938074908,
+      "size": "XS",
+      "category": "APPAREL",
+      "coo": "VN",
+      "quantity": 20,
+      "msrp": 125
+    },
+    {
+      "itemCode": "G4LS20B01",
+      "description": "EFFORTLESS SKORT",
+      "gender": "NA",
+      "color": "ONYX",
+      "upc": 192938074915,
+      "size": "S",
+      "category": "APPAREL",
+      "coo": "VN",
+      "quantity": 24,
+      "msrp": 125
+    },
+    {
+      "itemCode": "G4LS20B01",
+      "description": "EFFORTLESS SKORT",
+      "gender": "NA",
+      "color": "ONYX",
+      "upc": 192938074922,
+      "size": "M",
+      "category": "APPAREL",
+      "coo": "VN",
+      "quantity": 16,
+      "msrp": 125
+    },
+    {
+      "itemCode": "G4LS21G57",
+      "description": "Ladies Seasonal Glove",
+      "gender": "NA",
+      "color": "Baja",
+      "upc": 192938171607,
+      "size": "S",
+      "category": "ACCESSORIES",
+      "coo": "ID",
+      "quantity": 23,
+      "msrp": 35
+    },
+    {
+      "itemCode": "G4LS21G57",
+      "description": "Ladies Seasonal Glove",
+      "gender": "NA",
+      "color": "Baja",
+      "upc": 192938171614,
+      "size": "M",
+      "category": "ACCESSORIES",
+      "coo": "ID",
+      "quantity": 17,
+      "msrp": 35
+    },
+    {
+      "itemCode": "G4LS21G57",
+      "description": "Ladies Seasonal Glove",
+      "gender": "NA",
+      "color": "Baja",
+      "upc": 192938171621,
+      "size": "M/L",
+      "category": "ACCESSORIES",
+      "coo": "ID",
+      "quantity": 4,
+      "msrp": 35
+    },
+    {
+      "itemCode": "G4LS21G57",
+      "description": "Ladies Seasonal Glove",
+      "gender": "NA",
+      "color": "Baja",
+      "upc": 192938206583,
+      "size": "XS",
+      "category": "ACCESSORIES",
+      "coo": "ID",
+      "quantity": 18,
+      "msrp": 35
+    },
+    {
+      "itemCode": "G4LS21K79",
+      "description": "FEATHERWEIGHT ZIP POLO",
+      "gender": "NA",
+      "color": "TWILIGHT",
+      "upc": 192938121176,
+      "size": "S",
+      "category": "APPAREL",
+      "coo": "VN",
+      "quantity": 4,
+      "msrp": 120
+    },
+    {
+      "itemCode": "G4LS21K79",
+      "description": "FEATHERWEIGHT ZIP POLO",
+      "gender": "NA",
+      "color": "TWILIGHT",
+      "upc": 192938121183,
+      "size": "M",
+      "category": "APPAREL",
+      "coo": "VN",
+      "quantity": 20,
+      "msrp": 120
+    },
+    {
+      "itemCode": "G4LS21K79",
+      "description": "FEATHERWEIGHT ZIP POLO",
+      "gender": "NA",
+      "color": "LILAC",
+      "upc": 192938128755,
+      "size": "S",
+      "category": "APPAREL",
+      "coo": "VN",
+      "quantity": 16,
+      "msrp": 120
+    },
+    {
+      "itemCode": "G4LS21K79",
+      "description": "FEATHERWEIGHT ZIP POLO",
+      "gender": "NA",
+      "color": "LILAC",
+      "upc": 192938128779,
+      "size": "L",
+      "category": "APPAREL",
+      "coo": "VN",
+      "quantity": 10,
+      "msrp": 120
+    },
+    {
+      "itemCode": "G4LS21K84",
+      "description": "FEATHERWEIGHT SLEEVELESS POLO",
+      "gender": "NA",
+      "color": "LILAC",
+      "upc": 192938121367,
+      "size": "XS",
+      "category": "APPAREL",
+      "coo": "VN",
+      "quantity": 10,
+      "msrp": 110
+    },
+    {
+      "itemCode": "G4LS21K84",
+      "description": "FEATHERWEIGHT SLEEVELESS POLO",
+      "gender": "NA",
+      "color": "LILAC",
+      "upc": 192938121374,
+      "size": "S",
+      "category": "APPAREL",
+      "coo": "VN",
+      "quantity": 66,
+      "msrp": 110
+    },
+    {
+      "itemCode": "G4LS21K84",
+      "description": "FEATHERWEIGHT SLEEVELESS POLO",
+      "gender": "NA",
+      "color": "LILAC",
+      "upc": 192938121381,
+      "size": "M",
+      "category": "APPAREL",
+      "coo": "VN",
+      "quantity": 131,
+      "msrp": 110
+    },
+    {
+      "itemCode": "G4LS21K84",
+      "description": "FEATHERWEIGHT SLEEVELESS POLO",
+      "gender": "NA",
+      "color": "LILAC",
+      "upc": 192938121398,
+      "size": "L",
+      "category": "APPAREL",
+      "coo": "VN",
+      "quantity": 62,
+      "msrp": 110
+    },
+    {
+      "itemCode": "G4LS21K84",
+      "description": "FEATHERWEIGHT SLEEVELESS POLO",
+      "gender": "NA",
+      "color": "LILAC",
+      "upc": 192938121404,
+      "size": "XL",
+      "category": "APPAREL",
+      "coo": "VN",
+      "quantity": 30,
+      "msrp": 110
+    },
+    {
+      "itemCode": "G4LS21K86",
+      "description": "FEATHERWEIGHT FULL ZIP",
+      "gender": "NA",
+      "color": "ONYX",
+      "upc": 192938150411,
+      "size": "S",
+      "category": "APPAREL",
+      "coo": "VN",
+      "quantity": 10,
+      "msrp": 155
+    },
+    {
+      "itemCode": "G4LS21K86",
+      "description": "FEATHERWEIGHT FULL ZIP",
+      "gender": "NA",
+      "color": "ONYX",
+      "upc": 192938150428,
+      "size": "M",
+      "category": "APPAREL",
+      "coo": "VN",
+      "quantity": 10,
+      "msrp": 155
+    },
+    {
+      "itemCode": "G4LS21K86",
+      "description": "FEATHERWEIGHT FULL ZIP",
+      "gender": "NA",
+      "color": "ONYX",
+      "upc": 192938150435,
+      "size": "L",
+      "category": "APPAREL",
+      "coo": "VN",
+      "quantity": 10,
+      "msrp": 155
+    },
+    {
+      "itemCode": "G4LS21O16",
+      "description": "CARROLL HYBRID JACKET",
+      "gender": "NA",
+      "color": "TWILIGHT",
+      "upc": 192938122074,
+      "size": "S",
+      "category": "APPAREL",
+      "coo": "TH",
+      "quantity": 10,
+      "msrp": 255
+    },
+    {
+      "itemCode": "G4LS21O16",
+      "description": "CARROLL HYBRID JACKET",
+      "gender": "NA",
+      "color": "TWILIGHT",
+      "upc": 192938122081,
+      "size": "M",
+      "category": "APPAREL",
+      "coo": "TH",
+      "quantity": 10,
+      "msrp": 255
+    },
+    {
+      "itemCode": "G4LS21O16",
+      "description": "CARROLL HYBRID JACKET",
+      "gender": "NA",
+      "color": "TWILIGHT",
+      "upc": 192938122098,
+      "size": "L",
+      "category": "APPAREL",
+      "coo": "TH",
+      "quantity": 10,
+      "msrp": 255
+    },
+    {
+      "itemCode": "G4LS22B05",
+      "description": "A LINE SKORT",
+      "gender": "NA",
+      "color": "TWILIGHT",
+      "upc": 192938201571,
+      "size": "XS",
+      "category": "APPAREL",
+      "coo": "VN",
+      "quantity": 3,
+      "msrp": 145
+    },
+    {
+      "itemCode": "G4LS22B05",
+      "description": "A LINE SKORT",
+      "gender": "NA",
+      "color": "TWILIGHT",
+      "upc": 192938201618,
+      "size": "XL",
+      "category": "APPAREL",
+      "coo": "VN",
+      "quantity": 2,
+      "msrp": 145
+    },
+    {
+      "itemCode": "G4LS22EF14",
+      "description": "LADIES KILTIE DISRUPTOR",
+      "gender": "NA",
+      "color": "SNOW/CLOVER",
+      "upc": 192938202509,
+      "size": "11",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 1,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4LS22EF15",
+      "description": "STRIPE GALLIVANTER",
+      "gender": "NA",
+      "color": "SNOW/POPPY",
+      "upc": 192938192701,
+      "size": "10",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 1,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4LS22EF17",
+      "description": "LADIES GROSGRAIN GALLIVANTER",
+      "gender": "NA",
+      "color": "NA",
+      "upc": 192938188254,
+      "size": "8",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 4,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4LS22EF17",
+      "description": "LADIES GROSGRAIN GALLIVANTER",
+      "gender": "NA",
+      "color": "NA",
+      "upc": 192938188261,
+      "size": "8.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 4,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4LS22EF17",
+      "description": "LADIES GROSGRAIN GALLIVANTER",
+      "gender": "NA",
+      "color": "NA",
+      "upc": 192938188278,
+      "size": "9",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 9,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4LS22EF17",
+      "description": "LADIES GROSGRAIN GALLIVANTER",
+      "gender": "NA",
+      "color": "NA",
+      "upc": 192938188285,
+      "size": "9.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 5,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4LS22EF17",
+      "description": "LADIES GROSGRAIN GALLIVANTER",
+      "gender": "NA",
+      "color": "NA",
+      "upc": 192938188292,
+      "size": "10",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 9,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4LS22EF17",
+      "description": "WOMENS GROSSGRAIN",
+      "gender": "WOMENS",
+      "color": "SNOW / MONUMENT",
+      "upc": 192938188308,
+      "size": "10.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 1,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4LS22EF40",
+      "description": "LADIES MG4X2",
+      "gender": "NA",
+      "color": "SNOW",
+      "upc": 192938193005,
+      "size": "7",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 1,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4LS22EF40",
+      "description": "LADIES MG4X2",
+      "gender": "NA",
+      "color": "VISTA BLUE",
+      "upc": 192938193159,
+      "size": "8.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 33,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4LS22EF40",
+      "description": "LADIES MG4X2",
+      "gender": "NA",
+      "color": "VISTA BLUE",
+      "upc": 192938193166,
+      "size": "9",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 141,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4LS22EF40",
+      "description": "LADIES MG4X2",
+      "gender": "NA",
+      "color": "VISTA BLUE",
+      "upc": 192938193173,
+      "size": "9.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 191,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4LS22EF40",
+      "description": "LADIES MG4X2",
+      "gender": "NA",
+      "color": "VISTA BLUE",
+      "upc": 192938193180,
+      "size": "10",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 198,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4LS22EF40",
+      "description": "LADIES MG4X2",
+      "gender": "NA",
+      "color": "VISTA BLUE",
+      "upc": 192938193197,
+      "size": "10.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 157,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4LS22EF40",
+      "description": "LADIES MG4X2",
+      "gender": "NA",
+      "color": "VISTA BLUE",
+      "upc": 192938193203,
+      "size": "11",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 39,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4LS22G59",
+      "description": "Ladies Plus Glove",
+      "gender": "NA",
+      "color": "S/DGP",
+      "upc": 192938183549,
+      "size": "S",
+      "category": "ACCESSORIES",
+      "coo": "ID",
+      "quantity": 37,
+      "msrp": 40
+    },
+    {
+      "itemCode": "G4LS22G59",
+      "description": "Ladies Plus Glove",
+      "gender": "NA",
+      "color": "S/DGP",
+      "upc": 192938183556,
+      "size": "M",
+      "category": "ACCESSORIES",
+      "coo": "ID",
+      "quantity": 26,
+      "msrp": 40
+    },
+    {
+      "itemCode": "G4LS22G59",
+      "description": "Ladies Plus Glove",
+      "gender": "NA",
+      "color": "S/DGP",
+      "upc": 192938183563,
+      "size": "M/L",
+      "category": "ACCESSORIES",
+      "coo": "ID",
+      "quantity": 4,
+      "msrp": 40
+    },
+    {
+      "itemCode": "G4LS22K91",
+      "description": "PLEATED COLLAR SLEEVLESS POLO",
+      "gender": "NA",
+      "color": "SNOW",
+      "upc": 192938194521,
+      "size": "XS",
+      "category": "APPAREL",
+      "coo": "VN",
+      "quantity": 3,
+      "msrp": 110
+    },
+    {
+      "itemCode": "G4LS22K91",
+      "description": "PLEATED COLLAR SLEEVLESS POLO",
+      "gender": "NA",
+      "color": "SNOW",
+      "upc": 192938194538,
+      "size": "S",
+      "category": "APPAREL",
+      "coo": "VN",
+      "quantity": 3,
+      "msrp": 110
+    },
+    {
+      "itemCode": "G4LS22K91",
+      "description": "PLEATED COLLAR SLEEVLESS POLO",
+      "gender": "NA",
+      "color": "SNOW",
+      "upc": 192938194545,
+      "size": "M",
+      "category": "APPAREL",
+      "coo": "VN",
+      "quantity": 2,
+      "msrp": 110
+    },
+    {
+      "itemCode": "G4LS23A28KH",
+      "description": "LA KNEE HIGH SOCK",
+      "gender": "NA",
+      "color": "TWILIGHT",
+      "upc": 192938293378,
+      "size": "S/M",
+      "category": "ACCESSORIES",
+      "coo": "CN",
+      "quantity": 25,
+      "msrp": 24
+    },
+    {
+      "itemCode": "G4LS23A28KH",
+      "description": "LA KNEE HIGH SOCK",
+      "gender": "NA",
+      "color": "TWILIGHT",
+      "upc": 192938293385,
+      "size": "M/L",
+      "category": "ACCESSORIES",
+      "coo": "CN",
+      "quantity": 25,
+      "msrp": 24
+    },
+    {
+      "itemCode": "G4LS23B120",
+      "description": "LUXE 4-WAY STRETCH TWILL STRAIGHT LEG TROUSER",
+      "gender": "NA",
+      "color": "SNOW",
+      "upc": 192938274278,
+      "size": "2",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 20,
+      "msrp": 190
+    },
+    {
+      "itemCode": "G4LS23B120",
+      "description": "LUXE 4-WAY STRETCH TWILL STRAIGHT LEG TROUSER",
+      "gender": "NA",
+      "color": "STONE",
+      "upc": 192938274339,
+      "size": "2",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 12,
+      "msrp": 190
+    },
+    {
+      "itemCode": "G4LS23B120",
+      "description": "LUXE 4-WAY STRETCH TWILL STRAIGHT LEG TROUSER",
+      "gender": "NA",
+      "color": "SNOW",
+      "upc": 192938281023,
+      "size": "NA",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 17,
+      "msrp": 190
+    },
+    {
+      "itemCode": "G4LS23B120",
+      "description": "LUXE 4-WAY STRETCH TWILL STRAIGHT LEG TROUSER",
+      "gender": "NA",
+      "color": "STONE",
+      "upc": 192938281030,
+      "size": "NA",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 18,
+      "msrp": 190
+    },
+    {
+      "itemCode": "G4LS23K505A",
+      "description": "COLOUR BLOCK 1/4 ZIP",
+      "gender": "NA",
+      "color": "LHGR",
+      "upc": 192938260226,
+      "size": "XS",
+      "category": "APPAREL",
+      "coo": "TH",
+      "quantity": 24,
+      "msrp": 145
+    },
+    {
+      "itemCode": "G4LS23K505A",
+      "description": "COLOUR BLOCK 1/4 ZIP",
+      "gender": "NA",
+      "color": "LHGR",
+      "upc": 192938260233,
+      "size": "S",
+      "category": "APPAREL",
+      "coo": "TH",
+      "quantity": 60,
+      "msrp": 145
+    },
+    {
+      "itemCode": "G4LS23K505A",
+      "description": "COLOUR BLOCK 1/4 ZIP",
+      "gender": "NA",
+      "color": "LHGR",
+      "upc": 192938260240,
+      "size": "M",
+      "category": "APPAREL",
+      "coo": "TH",
+      "quantity": 36,
+      "msrp": 145
+    },
+    {
+      "itemCode": "G4LS23K802",
+      "description": "PLEATED COLLAR & CUFF POLO",
+      "gender": "NA",
+      "color": "SNOW",
+      "upc": 192938270997,
+      "size": "S",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 70,
+      "msrp": 120
+    },
+    {
+      "itemCode": "G4LS23K802A",
+      "description": "EMBROIDERED POLO",
+      "gender": "NA",
+      "color": "TWILIGHT",
+      "upc": 192938271031,
+      "size": "XS",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 176,
+      "msrp": 120
+    },
+    {
+      "itemCode": "G4LS23K802A",
+      "description": "EMBROIDERED POLO",
+      "gender": "NA",
+      "color": "TWILIGHT",
+      "upc": 192938271048,
+      "size": "S",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 67,
+      "msrp": 120
+    },
+    {
+      "itemCode": "G4LS23K863",
+      "description": "FEATHERWEIGHT SILKY TECH NYLON QUARTER ZIP POLO",
+      "gender": "NA",
+      "color": "SKY",
+      "upc": 192938262640,
+      "size": "S",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 50,
+      "msrp": 120
+    },
+    {
+      "itemCode": "G4LS23K863",
+      "description": "FEATHERWEIGHT SILKY TECH NYLON QUARTER ZIP POLO",
+      "gender": "NA",
+      "color": "SKY",
+      "upc": 192938262657,
+      "size": "M",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 40,
+      "msrp": 120
+    },
+    {
+      "itemCode": "G4LS23O18",
+      "description": "HYBRID TECH INTERLOCK MOTO JACKET",
+      "gender": "NA",
+      "color": "TWILIGHT",
+      "upc": 192938261155,
+      "size": "L",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 3,
+      "msrp": 295
+    },
+    {
+      "itemCode": "G4LS23O18",
+      "description": "HYBRID TECH INTERLOCK MOTO JACKET",
+      "gender": "NA",
+      "color": "TWILIGHT",
+      "upc": 192938261162,
+      "size": "XL",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 2,
+      "msrp": 295
+    },
+    {
+      "itemCode": "G4LS23O54",
+      "description": "QUILTED POLISHED NYLON MERINO WOOL LINED PUFF VEST",
+      "gender": "NA",
+      "color": "ONYX",
+      "upc": 192938321330,
+      "size": "XS",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 20,
+      "msrp": 350
+    },
+    {
+      "itemCode": "G4LS23O54",
+      "description": "QUILTED POLISHED NYLON MERINO WOOL LINED PUFF VEST",
+      "gender": "NA",
+      "color": "ONYX",
+      "upc": 192938321347,
+      "size": "S",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 50,
+      "msrp": 350
+    },
+    {
+      "itemCode": "G4LS23O54",
+      "description": "QUILTED POLISHED NYLON MERINO WOOL LINED PUFF VEST",
+      "gender": "NA",
+      "color": "ONYX",
+      "upc": 192938321354,
+      "size": "M",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 30,
+      "msrp": 350
+    },
+    {
+      "itemCode": "G4LS23O54A",
+      "description": "QUILTED POLISHED NYLON MERINO WOOL LINED PUFF VEST",
+      "gender": "NA",
+      "color": "SKY",
+      "upc": 192938321385,
+      "size": "XS",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 10,
+      "msrp": 350
+    },
+    {
+      "itemCode": "G4LS23O54A",
+      "description": "QUILTED POLISHED NYLON MERINO WOOL LINED PUFF VEST",
+      "gender": "NA",
+      "color": "SKY",
+      "upc": 192938321392,
+      "size": "S",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 25,
+      "msrp": 350
+    },
+    {
+      "itemCode": "G4LS23O54A",
+      "description": "QUILTED POLISHED NYLON MERINO WOOL LINED PUFF VEST",
+      "gender": "NA",
+      "color": "SKY",
+      "upc": 192938321408,
+      "size": "M",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 15,
+      "msrp": 350
+    },
+    {
+      "itemCode": "G4LS23S600B",
+      "description": "MOTHER GOLFER CREWS WEATER",
+      "gender": "NA",
+      "color": "TWILIGHT",
+      "upc": 192938273509,
+      "size": "XS",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 16,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4LS23S600B",
+      "description": "MOTHER GOLFER CREWS WEATER",
+      "gender": "NA",
+      "color": "TWILIGHT",
+      "upc": 192938273516,
+      "size": "S",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 36,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4LS23S600B",
+      "description": "MOTHER GOLFER CREWS WEATER",
+      "gender": "NA",
+      "color": "TWILIGHT",
+      "upc": 192938273523,
+      "size": "M",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 16,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4LS23S601",
+      "description": "COLOUR BLOCK 1/4 ZIP SWEATER",
+      "gender": "NA",
+      "color": "HGR",
+      "upc": 192938273608,
+      "size": "XS",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 20,
+      "msrp": 250
+    },
+    {
+      "itemCode": "G4MA23EF25",
+      "description": "Men MG4+",
+      "gender": "Men",
+      "color": "SNOW",
+      "upc": 192938287209,
+      "size": "8",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 32,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MA23EF25",
+      "description": "Men MG4+",
+      "gender": "Men",
+      "color": "SNOW",
+      "upc": 192938287216,
+      "size": "8.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 54,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MA23EF25",
+      "description": "Men MG4+",
+      "gender": "Men",
+      "color": "SNOW",
+      "upc": 192938287223,
+      "size": "9",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 105,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MA23EF25",
+      "description": "Men MG4+",
+      "gender": "Men",
+      "color": "SNOW",
+      "upc": 192938287230,
+      "size": "9.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 79,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MA23EF25",
+      "description": "Men MG4+",
+      "gender": "Men",
+      "color": "SNOW",
+      "upc": 192938287247,
+      "size": "10",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 64,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MA23EF25",
+      "description": "Men MG4+",
+      "gender": "Men",
+      "color": "SNOW",
+      "upc": 192938287254,
+      "size": "10.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 57,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MA23EF32",
+      "description": "Men PERFORATED G/DRIVE GOLF SHOE",
+      "gender": "Men",
+      "color": "TWILIGHT",
+      "upc": 192938295105,
+      "size": "8",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 24,
+      "msrp": 250
+    },
+    {
+      "itemCode": "G4MA23EF32",
+      "description": "Men PERFORATED G/DRIVE GOLF SHOE",
+      "gender": "Men",
+      "color": "TWILIGHT",
+      "upc": 192938295143,
+      "size": "10",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 87,
+      "msrp": 250
+    },
+    {
+      "itemCode": "G4MA23EF32",
+      "description": "Men PERFORATED G/DRIVE GOLF SHOE",
+      "gender": "Men",
+      "color": "TWILIGHT",
+      "upc": 192938295150,
+      "size": "10.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 18,
+      "msrp": 250
+    },
+    {
+      "itemCode": "G4MC0EF01",
+      "description": "MENS COLLECTION GALLIVANTER",
+      "gender": "MENS",
+      "color": "SNOW / MONUMENT",
+      "upc": 192938288084,
+      "size": "8",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 2,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MC0EF01",
+      "description": "MENS COLLECTION GALLIVANTER",
+      "gender": "MENS",
+      "color": "SNOW / MONUMENT",
+      "upc": 192938288107,
+      "size": "9",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 2,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MC0EF01",
+      "description": "MENS COLLECTION GALLIVANTER",
+      "gender": "MENS",
+      "color": "SNOW / MONUMENT",
+      "upc": 192938288121,
+      "size": "10",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 1,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MC0EF26",
+      "description": "Men MG4+",
+      "gender": "Men",
+      "color": "MONUMENT",
+      "upc": 192938288961,
+      "size": "8",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 37,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MC0EF26",
+      "description": "Men MG4+",
+      "gender": "Men",
+      "color": "MONUMENT",
+      "upc": 192938288978,
+      "size": "8.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 58,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MC0EF26",
+      "description": "Men MG4+",
+      "gender": "Men",
+      "color": "MONUMENT",
+      "upc": 192938288985,
+      "size": "9",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 119,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MC0EF26",
+      "description": "Men MG4+",
+      "gender": "Men",
+      "color": "MONUMENT",
+      "upc": 192938288992,
+      "size": "9.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 111,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MC0EF26",
+      "description": "Men MG4+",
+      "gender": "Men",
+      "color": "MONUMENT",
+      "upc": 192938289005,
+      "size": "10",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 90,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MC0EF26",
+      "description": "Men MG4+",
+      "gender": "Men",
+      "color": "MONUMENT",
+      "upc": 192938289012,
+      "size": "10.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 66,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MC0EF26",
+      "description": "Men MG4+",
+      "gender": "Men",
+      "color": "SNOW",
+      "upc": 192938289135,
+      "size": "8",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 287,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MC0EF26",
+      "description": "Men MG4+",
+      "gender": "Men",
+      "color": "SNOW",
+      "upc": 192938289142,
+      "size": "8.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 300,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MC0EF26",
+      "description": "Men MG4+",
+      "gender": "Men",
+      "color": "SNOW",
+      "upc": 192938289159,
+      "size": "9",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 391,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MC0EF26",
+      "description": "Men MG4+",
+      "gender": "Men",
+      "color": "SNOW",
+      "upc": 192938289166,
+      "size": "9.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 359,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MC0EF26",
+      "description": "Men MG4+",
+      "gender": "Men",
+      "color": "SNOW",
+      "upc": 192938289173,
+      "size": "10",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 371,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MC0EF26",
+      "description": "Men MG4+",
+      "gender": "Men",
+      "color": "SNOW",
+      "upc": 192938289180,
+      "size": "10.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 327,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MC0EF26",
+      "description": "Men MG4+",
+      "gender": "Men",
+      "color": "TWILIGHT",
+      "upc": 192938289302,
+      "size": "8",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 91,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MC0EF26",
+      "description": "Men MG4+",
+      "gender": "Men",
+      "color": "TWILIGHT",
+      "upc": 192938289319,
+      "size": "8.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 113,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MC0EF26",
+      "description": "Men MG4+",
+      "gender": "Men",
+      "color": "TWILIGHT",
+      "upc": 192938289326,
+      "size": "9",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 241,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MC0EF26",
+      "description": "Men MG4+",
+      "gender": "Men",
+      "color": "TWILIGHT",
+      "upc": 192938289333,
+      "size": "9.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 230,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MC0EF26",
+      "description": "Men MG4+",
+      "gender": "Men",
+      "color": "TWILIGHT",
+      "upc": 192938289340,
+      "size": "10",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 226,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MC0EF26",
+      "description": "Men MG4+",
+      "gender": "Men",
+      "color": "TWILIGHT",
+      "upc": 192938289357,
+      "size": "10.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 125,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MC0EF40",
+      "description": "MENS MG4X2",
+      "gender": "MENS",
+      "color": "TWILIGHT",
+      "upc": 192938289838,
+      "size": "9",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 7,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MC0EF40",
+      "description": "MENS MG4X2",
+      "gender": "MENS",
+      "color": "TWILIGHT",
+      "upc": 192938289852,
+      "size": "10",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 7,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MC0EF40",
+      "description": "MENS MG4X2",
+      "gender": "MENS",
+      "color": "TWILIGHT",
+      "upc": 192938289876,
+      "size": "11",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 11,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MC0EF40",
+      "description": "MENS MG4X2",
+      "gender": "MENS",
+      "color": "TWILIGHT",
+      "upc": 192938289890,
+      "size": "12",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 7,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MC0EF40",
+      "description": "MENS MG4X2",
+      "gender": "MENS",
+      "color": "TWILIGHT",
+      "upc": 192938289913,
+      "size": "13",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 1,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MC20EF03",
+      "description": "SADDLE GALLIVANTER",
+      "gender": "NA",
+      "color": "SNOW/TWILIGHT",
+      "upc": 192938076131,
+      "size": "8",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 3,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MC20EF03",
+      "description": "SADDLE GALLIVANTER",
+      "gender": "NA",
+      "color": "SNOW/TWILIGHT",
+      "upc": 192938076148,
+      "size": "8.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 3,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MC20EF03",
+      "description": "SADDLE GALLIVANTER",
+      "gender": "NA",
+      "color": "SNOW/TWILIGHT",
+      "upc": 192938076186,
+      "size": "10.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 6,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MF20EF26",
+      "description": "MENS MG4+",
+      "gender": "MENS",
+      "color": "SNOW",
+      "upc": 192938113393,
+      "size": "8",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 6,
+      "msrp": 195
+    },
+    {
+      "itemCode": "G4MF20EF26",
+      "description": "MENS MG4+",
+      "gender": "MENS",
+      "color": "SNOW",
+      "upc": 192938113409,
+      "size": "8.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 5,
+      "msrp": 195
+    },
+    {
+      "itemCode": "G4MF20EF26",
+      "description": "MENS MG4+",
+      "gender": "MENS",
+      "color": "TWILIGHT",
+      "upc": 192938113539,
+      "size": "7.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 1,
+      "msrp": 195
+    },
+    {
+      "itemCode": "G4MF21EF10",
+      "description": "MENS CAMO KNIT TUXEDO",
+      "gender": "MENS",
+      "color": "ONYX",
+      "upc": 192938166764,
+      "size": "9",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 3,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MF21EF10",
+      "description": "MENS CAMO KNIT TUXEDO",
+      "gender": "MENS",
+      "color": "ONYX",
+      "upc": 192938166788,
+      "size": "10",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 2,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MF21EF10",
+      "description": "MENS CAMO KNIT TUXEDO",
+      "gender": "MENS",
+      "color": "ONYX",
+      "upc": 192938166801,
+      "size": "11",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 3,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MF21EF10",
+      "description": "MENS CAMO KNIT TUXEDO",
+      "gender": "MENS",
+      "color": "ONYX",
+      "upc": 192938166825,
+      "size": "12",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 2,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MF21EF10",
+      "description": "MENS CAMO KNIT TUXEDO",
+      "gender": "MENS",
+      "color": "ONYX",
+      "upc": 192938166849,
+      "size": "13",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 2,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MF21EF40",
+      "description": "MENS MG4X2",
+      "gender": "MENS",
+      "color": "ONYX",
+      "upc": 192938173786,
+      "size": "9",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 8,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MF21EF40",
+      "description": "MENS MG4X2",
+      "gender": "MENS",
+      "color": "ONYX",
+      "upc": 192938173809,
+      "size": "10",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 2,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MF21EF40",
+      "description": "MENS MG4X2",
+      "gender": "MENS",
+      "color": "ONYX",
+      "upc": 192938173823,
+      "size": "11",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 3,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MF21EF40",
+      "description": "MENS MG4X2",
+      "gender": "MENS",
+      "color": "ONYX",
+      "upc": 192938173847,
+      "size": "12",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 7,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MF21EF40",
+      "description": "MENS MG4X2",
+      "gender": "MENS",
+      "color": "ONYX",
+      "upc": 192938173861,
+      "size": "13",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 6,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MF21EF40",
+      "description": "MENS MG4X2",
+      "gender": "MENS",
+      "color": "NIMBUS",
+      "upc": 192938176206,
+      "size": "8",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 10,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MF21EF40",
+      "description": "MENS MG4X2",
+      "gender": "MENS",
+      "color": "NIMBUS",
+      "upc": 192938176220,
+      "size": "9",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 15,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MF23K303",
+      "description": "Men TWO TONE RIB COLLAR TECH PIQUÉ POLO",
+      "gender": "Men",
+      "color": "ONYX",
+      "upc": 192938316510,
+      "size": "M",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 15,
+      "msrp": 120
+    },
+    {
+      "itemCode": "G4MF23K303",
+      "description": "Men TWO TONE RIB COLLAR TECH PIQUÉ POLO",
+      "gender": "Men",
+      "color": "ONYX",
+      "upc": 192938316527,
+      "size": "L",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 35,
+      "msrp": 120
+    },
+    {
+      "itemCode": "G4MF23K303",
+      "description": "Men TWO TONE RIB COLLAR TECH PIQUÉ POLO",
+      "gender": "Men",
+      "color": "ONYX",
+      "upc": 192938316534,
+      "size": "XL",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 35,
+      "msrp": 120
+    },
+    {
+      "itemCode": "G4MF23K303",
+      "description": "Men TWO TONE RIB COLLAR TECH PIQUÉ POLO",
+      "gender": "Men",
+      "color": "ONYX",
+      "upc": 192938316541,
+      "size": "XXL",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 15,
+      "msrp": 120
+    },
+    {
+      "itemCode": "G4MF23K303",
+      "description": "Men TWO TONE RIB COLLAR TECH PIQUÉ POLO",
+      "gender": "Men",
+      "color": "ONYX",
+      "upc": 192938376576,
+      "size": "3XL",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 10,
+      "msrp": 120
+    },
+    {
+      "itemCode": "G4MS21B42FB",
+      "description": "MENS CORE 5 POCKETS",
+      "gender": "MENS",
+      "color": "TWILIGHT",
+      "upc": 192938138495,
+      "size": "32",
+      "category": "APPAREL",
+      "coo": "TH",
+      "quantity": 5,
+      "msrp": 140
+    },
+    {
+      "itemCode": "G4MS21B42FB",
+      "description": "MENS CORE 5 POCKETS",
+      "gender": "MENS",
+      "color": "TWILIGHT",
+      "upc": 192938138518,
+      "size": "34",
+      "category": "APPAREL",
+      "coo": "TH",
+      "quantity": 7,
+      "msrp": 140
+    },
+    {
+      "itemCode": "G4MS21B42FB",
+      "description": "MENS CORE 5 POCKETS",
+      "gender": "MENS",
+      "color": "TWILIGHT",
+      "upc": 192938138532,
+      "size": "36",
+      "category": "APPAREL",
+      "coo": "TH",
+      "quantity": 5,
+      "msrp": 140
+    },
+    {
+      "itemCode": "G4MS21B42FB",
+      "description": "MENS CORE 5 POCKETS",
+      "gender": "MENS",
+      "color": "STONE",
+      "upc": 192938138570,
+      "size": "32",
+      "category": "APPAREL",
+      "coo": "TH",
+      "quantity": 5,
+      "msrp": 140
+    },
+    {
+      "itemCode": "G4MS21B42FB",
+      "description": "MENS CORE 5 POCKETS",
+      "gender": "MENS",
+      "color": "STONE",
+      "upc": 192938138594,
+      "size": "34",
+      "category": "APPAREL",
+      "coo": "TH",
+      "quantity": 7,
+      "msrp": 140
+    },
+    {
+      "itemCode": "G4MS21B42FB",
+      "description": "MENS CORE 5 POCKETS",
+      "gender": "MENS",
+      "color": "STONE",
+      "upc": 192938138617,
+      "size": "36",
+      "category": "APPAREL",
+      "coo": "TH",
+      "quantity": 5,
+      "msrp": 140
+    },
+    {
+      "itemCode": "G4MS21B42FB",
+      "description": "MENS CORE 5 POCKETS",
+      "gender": "MENS",
+      "color": "ONYX",
+      "upc": 192938139218,
+      "size": "32",
+      "category": "APPAREL",
+      "coo": "TH",
+      "quantity": 5,
+      "msrp": 140
+    },
+    {
+      "itemCode": "G4MS21B42FB",
+      "description": "MENS CORE 5 POCKETS",
+      "gender": "MENS",
+      "color": "ONYX",
+      "upc": 192938139232,
+      "size": "34",
+      "category": "APPAREL",
+      "coo": "TH",
+      "quantity": 7,
+      "msrp": 140
+    },
+    {
+      "itemCode": "G4MS21B42FB",
+      "description": "MENS CORE 5 POCKETS",
+      "gender": "MENS",
+      "color": "ONYX",
+      "upc": 192938139256,
+      "size": "36",
+      "category": "APPAREL",
+      "coo": "TH",
+      "quantity": 5,
+      "msrp": 140
+    },
+    {
+      "itemCode": "G4MS22EF27",
+      "description": "MENS MG4+",
+      "gender": "MENS",
+      "color": "SNOW/BLUEPRINT",
+      "upc": 192938203995,
+      "size": "8",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 3,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MS22EF27",
+      "description": "MENS MG4+",
+      "gender": "MENS",
+      "color": "SNOW/BLUEPRINT",
+      "upc": 192938204008,
+      "size": "8.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 4,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MS22EF30",
+      "description": "MENS MG4+",
+      "gender": "MENS",
+      "color": "SNOW",
+      "upc": 192938191445,
+      "size": "7",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 1,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MS22EF30",
+      "description": "MENS MG4+",
+      "gender": "MENS",
+      "color": "SNOW",
+      "upc": 192938191452,
+      "size": "7.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 17,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MS22EF32",
+      "description": "MENS G/DRIVE",
+      "gender": "MENS",
+      "color": "SNOW",
+      "upc": 192938191957,
+      "size": "10",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 1,
+      "msrp": 250
+    },
+    {
+      "itemCode": "G4MS22EF32",
+      "description": "MENS G/DRIVE",
+      "gender": "MENS",
+      "color": "SNOW",
+      "upc": 192938191995,
+      "size": "12",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 3,
+      "msrp": 250
+    },
+    {
+      "itemCode": "G4MS22F20",
+      "description": "MENS PERF QUARTER G",
+      "gender": "MENS",
+      "color": "NIMBUS",
+      "upc": 192938192428,
+      "size": "11",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 7,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MS22F20",
+      "description": "MENS PERF QUARTER G",
+      "gender": "MENS",
+      "color": "NIMBUS",
+      "upc": 192938192435,
+      "size": "11.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 11,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MS22F20",
+      "description": "MENS PERF QUARTER G",
+      "gender": "MENS",
+      "color": "NIMBUS",
+      "upc": 192938192442,
+      "size": "12",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 7,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MS22F20",
+      "description": "MENS PERF QUARTER G",
+      "gender": "MENS",
+      "color": "NIMBUS",
+      "upc": 192938192459,
+      "size": "12.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 4,
+      "msrp": 225
+    },
+    {
+      "itemCode": "G4MS22P04",
+      "description": "MENS MENS HYBRID SHORTS",
+      "gender": "MENS",
+      "color": "CHARCOAL CAMO",
+      "upc": 192938181835,
+      "size": "32",
+      "category": "APPAREL",
+      "coo": "TH",
+      "quantity": 5,
+      "msrp": 145
+    },
+    {
+      "itemCode": "G4MS22P04",
+      "description": "MENS MENS HYBRID SHORTS",
+      "gender": "MENS",
+      "color": "CHARCOAL CAMO",
+      "upc": 192938181859,
+      "size": "34",
+      "category": "APPAREL",
+      "coo": "TH",
+      "quantity": 7,
+      "msrp": 145
+    },
+    {
+      "itemCode": "G4MS22P04",
+      "description": "MENS MENS HYBRID SHORTS",
+      "gender": "MENS",
+      "color": "CHARCOAL CAMO",
+      "upc": 192938181873,
+      "size": "36",
+      "category": "APPAREL",
+      "coo": "TH",
+      "quantity": 5,
+      "msrp": 145
+    },
+    {
+      "itemCode": "G4MS22P04",
+      "description": "MENS MENS HYBRID SHORTS",
+      "gender": "MENS",
+      "color": "STONE",
+      "upc": 192938182139,
+      "size": "32",
+      "category": "APPAREL",
+      "coo": "TH",
+      "quantity": 5,
+      "msrp": 145
+    },
+    {
+      "itemCode": "G4MS22P04",
+      "description": "MENS MENS HYBRID SHORTS",
+      "gender": "MENS",
+      "color": "STONE",
+      "upc": 192938182153,
+      "size": "34",
+      "category": "APPAREL",
+      "coo": "TH",
+      "quantity": 7,
+      "msrp": 145
+    },
+    {
+      "itemCode": "G4MS22P04",
+      "description": "MENS MENS HYBRID SHORTS",
+      "gender": "MENS",
+      "color": "STONE",
+      "upc": 192938182177,
+      "size": "36",
+      "category": "APPAREL",
+      "coo": "TH",
+      "quantity": 5,
+      "msrp": 145
+    },
+    {
+      "itemCode": "G4MS23A30CRW",
+      "description": "STRIPED RIBBED CREW SOCK",
+      "gender": "NA",
+      "color": "TWILIGHT",
+      "upc": 192938296294,
+      "size": "M/L",
+      "category": "ACCESSORIES",
+      "coo": "CN",
+      "quantity": 50,
+      "msrp": 20
+    },
+    {
+      "itemCode": "G4MS23A30CRW",
+      "description": "STRIPED RIBBED CREW SOCK",
+      "gender": "NA",
+      "color": "TWILIGHT",
+      "upc": 192938296300,
+      "size": "L/XL",
+      "category": "ACCESSORIES",
+      "coo": "CN",
+      "quantity": 50,
+      "msrp": 20
+    },
+    {
+      "itemCode": "G4MS23EF101",
+      "description": "MENS QRT 1 PICKLE SHOE",
+      "gender": "MENS",
+      "color": "SNOW",
+      "upc": 192938296584,
+      "size": "8",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 1,
+      "msrp": 250
+    },
+    {
+      "itemCode": "G4MS23EF101",
+      "description": "MENS QRT 1 PICKLE SHOE",
+      "gender": "MENS",
+      "color": "SNOW",
+      "upc": 192938296591,
+      "size": "8.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 4,
+      "msrp": 250
+    },
+    {
+      "itemCode": "G4MS23EF101",
+      "description": "MENS QRT 1 PICKLE SHOE",
+      "gender": "MENS",
+      "color": "SNOW",
+      "upc": 192938296607,
+      "size": "9",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 5,
+      "msrp": 250
+    },
+    {
+      "itemCode": "G4MS23EF101",
+      "description": "MENS QRT 1 PICKLE SHOE",
+      "gender": "MENS",
+      "color": "SNOW",
+      "upc": 192938296614,
+      "size": "9.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 17,
+      "msrp": 250
+    },
+    {
+      "itemCode": "G4MS23EF101",
+      "description": "MENS QRT 1 PICKLE SHOE",
+      "gender": "MENS",
+      "color": "SNOW",
+      "upc": 192938296621,
+      "size": "10",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 11,
+      "msrp": 250
+    },
+    {
+      "itemCode": "G4MS23EF101",
+      "description": "MENS QRT 1 PICKLE SHOE",
+      "gender": "MENS",
+      "color": "SNOW",
+      "upc": 192938296638,
+      "size": "10.5",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 5,
+      "msrp": 250
+    },
+    {
+      "itemCode": "GLG000001",
+      "description": "ESSENTIAL SILCONE PATCH GLOVE",
+      "gender": "NA",
+      "color": "Baja",
+      "upc": 192938363729,
+      "size": "S",
+      "category": "ACCESSORIES",
+      "coo": "IN",
+      "quantity": 78,
+      "msrp": 35
+    },
+    {
+      "itemCode": "GLG000001",
+      "description": "ESSENTIAL SILCONE PATCH GLOVE",
+      "gender": "NA",
+      "color": "Baja",
+      "upc": 192938363736,
+      "size": "M",
+      "category": "ACCESSORIES",
+      "coo": "IN",
+      "quantity": 48,
+      "msrp": 35
+    },
+    {
+      "itemCode": "GLG000001",
+      "description": "ESSENTIAL SILCONE PATCH GLOVE",
+      "gender": "NA",
+      "color": "Baja",
+      "upc": 192938363743,
+      "size": "M/L",
+      "category": "ACCESSORIES",
+      "coo": "IN",
+      "quantity": 21,
+      "msrp": 35
+    },
+    {
+      "itemCode": "GLG000001",
+      "description": "Women  WOMEN'S ESSENTIAL GLOVE",
+      "gender": "Women",
+      "color": "BLUSH",
+      "upc": 192938363965,
+      "size": "L",
+      "category": "ACCESSORIES",
+      "coo": "IN",
+      "quantity": 30,
+      "msrp": 35
+    },
+    {
+      "itemCode": "GLG000001",
+      "description": "ESSENTIAL SILCONE PATCH GLOVE",
+      "gender": "NA",
+      "color": "S/BLU",
+      "upc": 192938364214,
+      "size": "XS",
+      "category": "ACCESSORIES",
+      "coo": "IN",
+      "quantity": 17,
+      "msrp": 35
+    },
+    {
+      "itemCode": "GLG000001",
+      "description": "ESSENTIAL SILCONE PATCH GLOVE",
+      "gender": "NA",
+      "color": "S/BLU",
+      "upc": 192938364221,
+      "size": "S",
+      "category": "ACCESSORIES",
+      "coo": "IN",
+      "quantity": 23,
+      "msrp": 35
+    },
+    {
+      "itemCode": "GLG000001",
+      "description": "ESSENTIAL SILCONE PATCH GLOVE",
+      "gender": "NA",
+      "color": "S/BLU",
+      "upc": 192938364238,
+      "size": "M",
+      "category": "ACCESSORIES",
+      "coo": "IN",
+      "quantity": 17,
+      "msrp": 35
+    },
+    {
+      "itemCode": "GLG000001",
+      "description": "ESSENTIAL SILCONE PATCH GLOVE",
+      "gender": "NA",
+      "color": "S/BLU",
+      "upc": 192938364245,
+      "size": "M/L",
+      "category": "ACCESSORIES",
+      "coo": "IN",
+      "quantity": 3,
+      "msrp": 35
+    },
+    {
+      "itemCode": "GLG000001",
+      "description": "ESSENTIAL SILCONE PATCH GLOVE",
+      "gender": "NA",
+      "color": "SUNSHINE",
+      "upc": 192938364580,
+      "size": "M/L",
+      "category": "ACCESSORIES",
+      "coo": "IN",
+      "quantity": 1,
+      "msrp": 35
+    },
+    {
+      "itemCode": "GLO000012",
+      "description": "CIRCLE G'S COATED NYLON QUILTED PUFFER VEST",
+      "gender": "NA",
+      "color": "ISLE",
+      "upc": 192938337393,
+      "size": "S",
+      "category": "APPAREL",
+      "coo": "CN",
+      "quantity": 1,
+      "msrp": 475
+    },
+    {
+      "itemCode": "GMF000010",
+      "description": "MENS GALLIVANTER G/LOCK",
+      "gender": "MENS",
+      "color": "TWILIGHT CAMO",
+      "upc": 192938393214,
+      "size": "9",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 2,
+      "msrp": 250
+    },
+    {
+      "itemCode": "GMF000010",
+      "description": "MENS GALLIVANTER G/LOCK",
+      "gender": "MENS",
+      "color": "TWILIGHT CAMO",
+      "upc": 192938393238,
+      "size": "10",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 1,
+      "msrp": 250
+    },
+    {
+      "itemCode": "GMF000010",
+      "description": "MENS GALLIVANTER G/LOCK",
+      "gender": "MENS",
+      "color": "TWILIGHT CAMO",
+      "upc": 192938393252,
+      "size": "11",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 1,
+      "msrp": 250
+    },
+    {
+      "itemCode": "GMF000010",
+      "description": "MENS GALLIVANTER G/LOCK",
+      "gender": "MENS",
+      "color": "TWILIGHT CAMO",
+      "upc": 192938393276,
+      "size": "12",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 1,
+      "msrp": 250
+    },
+    {
+      "itemCode": "GMF000070",
+      "description": "MENS GALLIVANTER CAMO",
+      "gender": "MENS",
+      "color": "SNOW/TWILIGHT",
+      "upc": 192938464280,
+      "size": "11",
+      "category": "FOOTWEAR",
+      "coo": "CN",
+      "quantity": 1,
+      "msrp": 225
+    },
+    {
+      "itemCode": "GUC000001",
+      "description": "DAYTONA PLUS CARRY GOLF BAG",
+      "gender": "NA",
+      "color": "STONE",
+      "upc": 192938324430,
+      "size": "OS",
+      "category": "ACCESSORIES",
+      "coo": "CN",
+      "quantity": 150,
+      "msrp": 375
+    }
+  ],
+  "sizesByCategory": {
+    "FOOTWEAR": {
+      "7": 534,
+      "8": 909,
+      "9": 1048,
+      "10": 1071,
+      "11": 66,
+      "12": 27,
+      "13": 9,
+      "6.5": 232,
+      "7.5": 621,
+      "8.5": 717,
+      "9.5": 992,
+      "10.5": 762,
+      "11.5": 11,
+      "12.5": 4
+    },
+    "APPAREL": {
+      "2": 40,
+      "4": 16,
+      "6": 7,
+      "32": 25,
+      "34": 35,
+      "36": 25,
+      "L": 144,
+      "XL": 75,
+      "XS": 424,
+      "S": 686,
+      "M": 445,
+      "NA": 37,
+      "XXL": 15,
+      "3XL": 10
+    },
+    "ACCESSORIES": {
+      "OS": 2600,
+      "OSFA": 62,
+      "XS": 369,
+      "M": 765,
+      "M/L": 664,
+      "S": 830,
+      "S/M": 85,
+      "L/XL": 50,
+      "L": 30
+    },
+    "HEADWEAR": {
+      "OS": 214
+    }
+  },
+  "summary": {
+    "totalUnits": 14656,
+    "totalMsrp": 3022305,
+    "uniqueProducts": 80,
+    "uniqueSkus": 272
+  }
+}
